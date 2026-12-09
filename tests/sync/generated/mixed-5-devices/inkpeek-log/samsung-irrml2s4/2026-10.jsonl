@@ -1,0 +1,82 @@
+{"t":[1790813395987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"한국어","kind":"word","lang":"en","meaning":"Korean"}
+{"t":[1790863796000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS)","c":1}
+{"t":[1790863797000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ひらがな","kind":"word","lang":"en","meaning":"hiragana, ещё","c":1}
+{"t":[1790896257000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ґанок","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"hedgehog, ещё"}
+{"t":[1790896317987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ｶﾀｶﾅ","lang":"Russian","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"Он сказал: \"Иди!\"\"\t\\ 1. Bedeutung"}
+{"t":[1790899979000,0],"d":"samsung-irrml2s4","op":"saved.del","text":"İstanbul"}
+{"t":[1790900098987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Öl","lang":"English","section":"offline-de","ver":-1532418720,"model":"bergamot","answer":"oil"}
+{"t":[1790914741000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Com'è bello!","kind":"phrase","lang":"en","meaning":"How beautiful!","c":1}
+{"t":[1790986741007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"שָׁלוֹם","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"peace (pointed)\"]}"}
+{"t":[1790986801000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Ǆemal","kind":"word","lang":"en","meaning":"Djemal","c":1}
+{"t":[1791091623000,1],"d":"samsung-irrml2s4","op":"history.seen","text":"日本語","kind":"word","lang":"en","meaning":"Japanese","c":1}
+{"t":[1791127742987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Er sagte: \"Komm!\"","kind":"phrase","lang":"ru","meaning":"Он сказал: \"Иди!\" (2)","c":1}
+{"t":[1791160204007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"съесть","kind":"word","lang":"en","meaning":"to eat up (2)","base":"есть","c":1}
+{"t":[1791160266007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"ru","meaning":"сыр (NFD)","c":1}
+{"t":[1791160326007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"wisdom (2)\"}"}
+{"t":[1791196386007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ひらがな","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"hiragana"}
+{"t":[1791325985987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"corazón","kind":"word","lang":"en","meaning":"heart, ещё","c":2}
+{"t":[1791390786987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":2}
+{"t":[1791426788000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"👨‍👩‍👧","kind":"word","lang":"ru","meaning":"семья","c":1}
+{"t":[1791495249000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"en","meaning":"I close the door!","c":1}
+{"t":[1791534909000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you? (2)","c":1}
+{"t":[1791632230987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot, ещё","c":1}
+{"t":[1791635890987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"사랑해요","kind":"phrase","lang":"en","meaning":"I love you"}
+{"t":[1791639492007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Ha­us","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Tokyo\"]}"}
+{"t":[1791675553987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"STRASSE","kind":"word","lang":"en","meaning":"street"}
+{"t":[1791715215000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово (2)"}
+{"t":[1791754874987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"analysis","ver":3,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"wisdom\"\t\\ 1. Bedeutung"}
+{"t":[1791754876000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"più","kind":"word","lang":"en","meaning":"more (2)"}
+{"t":[1791765738000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠, ещё","c":1}
+{"t":[1791798138987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese, ещё","c":1}
+{"t":[1791798140000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"¿Qué tal?","lang":"Russian","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Как дела? (2)\"]}"}
+{"t":[1791830781007,1],"d":"samsung-irrml2s4","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street (2)","c":2}
+{"t":[1791834381007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"maçã","kind":"word","lang":"en","meaning":"apple (2)","c":1}
+{"t":[1791902963000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"en","meaning":"sigmas with marks, ещё","c":1}
+{"t":[1791935364000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Zeile Trenner","kind":"phrase","lang":"ru","meaning":"разделитель строк U+2028","c":2}
+{"t":[1791935365007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":3}
+{"t":[1791935605000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Wie geht's?","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"How are you?"}
+{"t":[1791968067000,0],"d":"samsung-irrml2s4","op":"history.del","text":"¡Hola, amigo!"}
+{"t":[1792004248007,0],"d":"samsung-irrml2s4","op":"saved.del","text":"Haus "}
+{"t":[1792004249007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house, ещё","c":1}
+{"t":[1792105230000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово, ещё","c":1}
+{"t":[1792105231000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"日本語","kind":"word","lang":"en","meaning":"Japanese","c":2}
+{"t":[1792173631000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":2}
+{"t":[1792181013000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"op": "ai.put", "d": "samsung-irrml2s4", "text": "Zeile eins\nZeile zwei", "lang": "English", "section": "quick", "ver": -1532418720, "model": "gpt-5.2-mini", "answer": "{\"translation\":\"lukewarm\"}", "t": [1792213472987, 0]}
+{"t":[1792217133000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Häuser","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"houses\"}"}
+{"t":[1792296397000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ΣΟΦΙΑ","kind":"word","lang":"en","meaning":"wisdom","c":3}
+{"t":[1792368701000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Öl","kind":"word","lang":"en","meaning":"oil (2)","c":1}
+{"t":[1792408363987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"дом","kind":"word","lang":"en","meaning":"house (2)","c":3}
+{"t":[1792476825007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Er sagte: \"Komm!\"","lang":"Russian","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Он сказал: \\\"Иди!\\\"\"}"}
+{"t":[1792545287000,0],"d":"samsung-irrml2s4","op":"saved.del","text":"Σ"}
+{"t":[1792545288007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":1}
+{"t":[1792754148007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"garçon","kind":"word","lang":"en","meaning":"boy","c":1}
+{"t":[1792757807987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Straße","kind":"word","lang":"en","meaning":"street"}
+{"t":[1792822608000,0],"d":"samsung-irrml2s4","op":"history.del","text":"garçon"}
+{"t":[1792822671000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"съесть","kind":"word","lang":"en","meaning":"to eat up","base":"есть","c":2}
+{"t":[1792829930987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Ha­us","kind":"word","lang":"ru","meaning":"дом (мягкий перенос)","c":1}
+{"t":[1792862450987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"사랑해요","kind":"phrase","lang":"en","meaning":"I love you"}
+{"t":[1792894851000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?” (2)"}
+{"t":[1792927372000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"perché","kind":"word","lang":"en","meaning":"why"}
+{"t":[1793003155987,0],"d":"samsung-irrml2s4","op":"saved.del","text":"garçon"}
+{"t":[1793006876000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?”"}
+{"t":[1793010597000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ひらがな","kind":"word","lang":"en","meaning":"hiragana","c":2}
+{"t":[1793014256987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"사랑해요","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"I love you\"\t\\ 1. Bedeutung"}
+{"t":[1793017976987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"日本語","kind":"word","lang":"en","meaning":"Japanese, ещё"}
+{"t":[1793090159000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":2}
+{"t":[1793234220987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"\u0001steuer\u001f","kind":"word","lang":"ru","meaning":"управляющие символы, ещё","c":1}
+{"t":[1793241482000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"café","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"bigger\"]}"}
+{"t":[1793273943000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел), ещё","c":1}
+{"t":[1793277543000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Käse","lang":"Russian","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"сыр (NFD)\"]}"}
+{"t":[1793342403007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел)"}
+{"t":[1793342404000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793342404000,1],"d":"samsung-irrml2s4","op":"ai.put","text":"съесть","lang":"English","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"to eat up (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793421727000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul","c":1}
+{"t":[1793421728000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"STRASSE","kind":"word","lang":"en","meaning":"street, ещё","c":1}
+{"t":[1793425508000,0],"d":"samsung-irrml2s4","op":"history.del","text":" Haus"}
+{"t":[1793425509007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk","c":2}
+{"t":[1793429229987,0],"d":"samsung-irrml2s4","op":"history.del","text":"שלום"}
+{"t":[1793432890000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed), ещё"}
+{"t":[1793436492007,0],"d":"samsung-irrml2s4","op":"history.del","text":"дом"}
+{"t":[1793440211987,0],"d":"samsung-irrml2s4","op":"saved.del","text":"Добрый вечер!"}
+{"t":[1793472671987,0],"d":"samsung-irrml2s4","op":"history.del","text":"Ha­us"}

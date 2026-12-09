@@ -1,0 +1,53 @@
+{"t":[1785574920000,0],"d":"mac-earhzjsk","op":"ai.put","text":"Tab\there","lang":"Russian","section":"context","ver":0,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"табуляция\tвнутри\"\t\\ 1. Bedeutung"}
+{"t":[1785582120000,0],"d":"mac-earhzjsk","op":"saved.put","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?"}
+{"t":[1785585841987,0],"d":"mac-earhzjsk","op":"history.seen","text":"nul\u0000inside","kind":"word","lang":"ru","meaning":"NUL внутри","c":1}
+{"t":[1785596705000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend! (2)","c":1}
+{"t":[1785632765007,0],"d":"mac-earhzjsk","op":"history.seen","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana (2)","c":1}
+{"t":[1785697686000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь! (NFD) (2)","c":1}
+{"t":[1785730087007,0],"d":"mac-earhzjsk","op":"ai.put","text":"coração","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"I love you\"]}"}
+{"t":[1785809408000,0],"d":"mac-earhzjsk","op":"history.seen","text":"תודה רבה","kind":"phrase","lang":"ru","meaning":"Большое спасибо","c":1}
+{"t":[1785881593000,0],"d":"mac-earhzjsk","op":"saved.put","text":"Fuß","kind":"word","lang":"ru","meaning":"нога, ступня, ещё"}
+{"t":[1785881652987,0],"d":"mac-earhzjsk","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat","c":1}
+{"t":[1785914053000,0],"d":"mac-earhzjsk","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":1}
+{"t":[1785982515007,0],"d":"mac-earhzjsk","op":"ai.put","text":"Σ","lang":"Russian","section":"analysis","ver":3,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"масло\"\t\\ 1. Bedeutung"}
+{"t":[1786086915000,0],"d":"mac-earhzjsk","op":"saved.put","text":"\tHaus\n","kind":"word","lang":"ru","meaning":"дом (табуляция, перевод строки)"}
+{"t":[1786234877007,1],"d":"mac-earhzjsk","op":"history.seen","text":"Zeile eins\nZeile zwei","kind":"phrase","lang":"ru","meaning":"строка один\nстрока два","c":1}
+{"t":[1786238477000,0],"d":"mac-earhzjsk","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus","c":1}
+{"t":[1786346599000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Straße","kind":"word","lang":"ru","meaning":"die Straße (pl. Straßen) — улица","c":1}
+{"t":[1786379059007,0],"d":"mac-earhzjsk","op":"history.seen","text":"źdźbło","kind":"word","lang":"ru","meaning":"стебель","c":1}
+{"t":[1786379060000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Häuser","kind":"word","lang":"ru","meaning":"дома","base":"Haus","c":1}
+{"t":[1786476440987,0],"d":"mac-earhzjsk","op":"ai.put","text":"café","lang":"Russian","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"дом (пробел справа) (2)\"\t\\ 1. Bedeutung"}
+{"t":[1786584502000,0],"d":"mac-earhzjsk","op":"history.seen","text":"nul\u0000inside","kind":"word","lang":"ru","meaning":"NUL внутри (2)","c":2}
+{"t":[1786627764000,0],"d":"mac-earhzjsk","op":"saved.put","text":"GROẞ","kind":"word","lang":"ru","meaning":"большой"}
+{"t":[1786660164000,0],"d":"mac-earhzjsk","op":"history.seen","text":"مرحبا","kind":"word","lang":"ru","meaning":"привет","c":1}
+{"t":[1786746744000,0],"d":"mac-earhzjsk","op":"ai.put","text":"größer","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"bigger, ещё"}
+{"t":[1786753943987,0],"d":"mac-earhzjsk","op":"history.del","text":"שלום"}
+{"t":[1786753945000,0],"d":"mac-earhzjsk","op":"saved.del","text":"Öl"}
+{"t":[1786754006007,0],"d":"mac-earhzjsk","op":"history.seen","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul","c":1}
+{"t":[1786822587000,0],"d":"mac-earhzjsk","op":"history.seen","text":"élève","kind":"word","lang":"ru","meaning":"ученик","base":"élever","c":1}
+{"t":[1786822648000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел)","c":1}
+{"t":[1786837170000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Mädchen","kind":"word","lang":"en","meaning":"girl","c":1}
+{"t":[1786840830000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел) (2)","c":2}
+{"t":[1786873232987,0],"d":"mac-earhzjsk","op":"history.seen","text":"תודה רבה","kind":"phrase","lang":"ru","meaning":"Большое спасибо (2)","c":2}
+{"t":[1786905633000,0],"d":"mac-earhzjsk","op":"ai.put","text":"한국어","lang":"Russian","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"корейский язык\"]}"}
+{"t":[1786938094000,0],"d":"mac-earhzjsk","op":"history.seen","text":"​Haus","kind":"word","lang":"ru","meaning":"дом (пробел нулевой ширины) (2)","c":1}
+{"t":[1787118335007,0],"d":"mac-earhzjsk","op":"history.del","text":"ΟΔΟΣ"}
+{"t":[1787121936000,0],"d":"mac-earhzjsk","op":"history.seen","text":"ґанок","kind":"word","lang":"en","meaning":"porch","c":1}
+{"t":[1787154336000,0],"d":"mac-earhzjsk","op":"saved.put","text":"كتاب","kind":"word","lang":"en","meaning":"book, ещё"}
+{"t":[1787219199987,0],"d":"mac-earhzjsk","op":"history.seen","text":"Tab\there","kind":"phrase","lang":"ru","meaning":"табуляция\tвнутри (2)","c":1}
+{"t":[1787255200007,0],"d":"mac-earhzjsk","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠 (2)","c":1}
+{"t":[1787294801007,0],"d":"mac-earhzjsk","op":"history.del","text":"cœur"}
+{"t":[1787294801007,1],"d":"mac-earhzjsk","op":"history.seen","text":"coração","kind":"word","lang":"ru","meaning":"сердце","c":1}
+{"t":[1787330861000,1],"d":"mac-earhzjsk","op":"history.del","text":"città"}
+{"t":[1787334581007,0],"d":"mac-earhzjsk","op":"history.seen","text":"ΣΟΦΙΑ","kind":"word","lang":"ru","meaning":"мудрость (2)","c":1}
+{"t":[1787370581000,0],"d":"mac-earhzjsk","op":"saved.del","text":"łódź"}
+{"t":[1787471441000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Öl","kind":"word","lang":"ru","meaning":"масло","c":1}
+{"t":[1787543561987,0],"d":"mac-earhzjsk","op":"history.seen","text":"👨‍👩‍👧","kind":"word","lang":"en","meaning":"family (2)","c":1}
+{"t":[1787680548007,0],"d":"mac-earhzjsk","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"ru","meaning":"дом 🏠","c":2}
+{"t":[1787777869000,0],"d":"mac-earhzjsk","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend!","c":2}
+{"t":[1787813869000,0],"d":"mac-earhzjsk","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":1}
+{"t":[1787853529000,0],"d":"mac-earhzjsk","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"ru","meaning":"Привет, друг!"}
+{"t":[1787986911987,0],"d":"mac-earhzjsk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел), ещё","c":3}
+{"t":[1787990512000,0],"d":"mac-earhzjsk","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"ru","meaning":"улица","c":1}
+{"t":[1788030112000,0],"d":"mac-earhzjsk","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1788195715007,0],"d":"mac-earhzjsk","op":"history.seen","text":"日本語","kind":"word","lang":"en","meaning":"Japanese","c":1}

@@ -1,0 +1,77 @@
+{"t":[1796163163007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"coração","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"heart\"]}"}
+{"t":[1796199227987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"GROẞ","kind":"word","lang":"en","meaning":"big (2)"}
+{"t":[1796206491007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"дом","kind":"word","lang":"en","meaning":"house, ещё","c":1}
+{"t":[1796242792987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ґанок","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"porch\"\t\\ 1. Bedeutung"}
+{"t":[1796282454007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"\u0001steuer\u001f","lang":"Russian","section":"analysis","ver":2071311475,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"управляющие символы\"\t\\ 1. Bedeutung"}
+{"t":[1796383373987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!","c":1}
+{"t":[1796419375000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Tab\there","kind":"phrase","lang":"ru","meaning":"табуляция\tвнутри, ещё"}
+{"t":[1796430236000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Zeile Trenner","kind":"phrase","lang":"ru","meaning":"разделитель строк U+2028 (2)","c":3}
+{"t":[1796531036000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?","c":1}
+{"t":[1796700420000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"élève","kind":"word","lang":"en","meaning":"pupil","base":"élever","c":1}
+{"t":[1796736660987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"東京","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Tokyo, ещё\"}"}
+{"t":[1796740263000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more","c":2}
+{"t":[1796743864000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё"}
+{"t":[1796776324987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"GROẞ","kind":"word","lang":"en","meaning":"big","c":4}
+{"t":[1796844725000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"\u0001steuer\u001f","kind":"word","lang":"ru","meaning":"управляющие символы"}
+{"t":[1796887985007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin","c":1}
+{"t":[1796888104987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"a/b </script> & <b>","lang":"Russian","section":"offline-de","ver":3,"model":"bergamot","answer":"<разметка> & «кавычки» (2)"}
+{"t":[1796920505000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":4}
+{"t":[1796920505007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house","c":3}
+{"t":[1796920505007,1],"d":"samsung-irrml2s4","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь! (NFD), ещё","c":2}
+{"t":[1797046809000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram","c":2}
+{"t":[1797093730000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"İstanbul","lang":"Russian","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Стамбул (2)\"\t\\ 1. Bedeutung"}
+{"t":[1797097330987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"їжак","kind":"word","lang":"ru","meaning":"ёж","c":1}
+{"t":[1797241634987,0],"d":"samsung-irrml2s4","op":"history.del","text":"pingüino"}
+{"t":[1797274095000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1797339076000,0],"d":"samsung-irrml2s4","op":"saved.del","text":"cœur"}
+{"t":[1797375077000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Er sagte: \"Komm!\"","kind":"phrase","lang":"ru","meaning":"Он сказал: \"Иди!\", ещё","c":2}
+{"t":[1797407477000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Com'è bello!","kind":"phrase","lang":"ru","meaning":"Как красиво!, ещё"}
+{"t":[1797411137987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer","c":2}
+{"t":[1797443538000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer","c":3}
+{"t":[1797447138000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Haus","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"to eat up\"}"}
+{"t":[1797447139000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"città","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"city, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1797479659987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"漢字","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"kanji\"}"}
+{"t":[1797519322007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street (2)","c":2}
+{"t":[1797522922007,0],"d":"samsung-irrml2s4","op":"saved.del","text":"مرحبا"}
+{"t":[1797526642007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Straße","kind":"word","lang":"en","meaning":"street"}
+{"t":[1797562822007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Übung","kind":"word","lang":"en","meaning":"exercise"}
+{"t":[1797598944987,0],"d":"samsung-irrml2s4","op":"ai.put","text":"ılık","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"lukewarm"}
+{"t":[1797606144987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!","c":1}
+{"t":[1797703647000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese (2)","c":5}
+{"t":[1797707307000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1797786750007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Zeile Trenner","kind":"phrase","lang":"ru","meaning":"разделитель строк U+2028, ещё"}
+{"t":[1797790350007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (NEL, разделитель абзацев)","c":2}
+{"t":[1797794010007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Straße","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"street (2)\"]}"}
+{"t":[1797797609987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Übung","kind":"word","lang":"en","meaning":"exercise (2)","c":1}
+{"t":[1797938073000,0],"d":"samsung-irrml2s4","op":"saved.del","text":"Haus 🏠"}
+{"t":[1797938073000,1],"d":"samsung-irrml2s4","op":"saved.put","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street"}
+{"t":[1798002934000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел) (2)"}
+{"t":[1798006597000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"nul\u0000inside","lang":"Russian","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"NUL внутри (2)\"\t\\ 1. Bedeutung"}
+{"t":[1798010198987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","kind":"phrase","lang":"ru","meaning":"очень длинный отрывок, ещё"}
+{"t":[1798010200000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Wie geht's?","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"How are you?\"}"}
+{"t":[1798013799987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"ılık","kind":"word","lang":"en","meaning":"lukewarm (2)","c":2}
+{"t":[1798057182987,0],"d":"samsung-irrml2s4","op":"history.del","text":"السلام عليكم"}
+{"t":[1798089583007,0],"d":"samsung-irrml2s4","op":"history.del","text":"їжак"}
+{"t":[1798194045007,1],"d":"samsung-irrml2s4","op":"history.del","text":"Er sagte: \"Komm!\""}
+{"t":[1798194045007,2],"d":"samsung-irrml2s4","op":"history.del","text":"Häuser"}
+{"t":[1798194045007,3],"d":"samsung-irrml2s4","op":"saved.del","text":" Haus"}
+{"t":[1798194045007,4],"d":"samsung-irrml2s4","op":"ai.put","text":"كتاب","lang":"Russian","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"дом (пробел слева)\"\t\\ 1. Bedeutung"}
+{"t":[1798226447000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Häuser","kind":"word","lang":"en","meaning":"houses, ещё","base":"Haus","c":1}
+{"t":[1798226687000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"niño","kind":"word","lang":"en","meaning":"child, ещё","c":1}
+{"t":[1798356407000,0],"d":"samsung-irrml2s4","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":4}
+{"t":[1798356409000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Haus 🏠","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"house 🏠\"]}"}
+{"t":[1798356469000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"\u039f\u0394\u039f\u03a3","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"translation\":\"street, \u0435\u0449\u0451\"}"}
+{"t":[1798453912987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":1}
+{"t":[1798489973007,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Добрый вечер!","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Good evening!\"\t\\ 1. Bedeutung"}
+{"t":[1798526093000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Übung","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"exercise"}
+{"t":[1798562093987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":5}
+{"t":[1798594495000,0],"d":"samsung-irrml2s4","op":"history.del","text":"Fuß"}
+{"t":[1798594496007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1798601696987,0],"d":"samsung-irrml2s4","op":"history.seen","text":"delchar","kind":"word","lang":"ru","meaning":"DEL внутри","c":1}
+{"t":[1798601697987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"Er sagte: \"Komm!\"","kind":"phrase","lang":"ru","meaning":"Он сказал: \"Иди!\""}
+{"t":[1798605298007,0],"d":"samsung-irrml2s4","op":"history.seen","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","kind":"phrase","lang":"ru","meaning":"очень длинный отрывок, ещё","c":1}
+{"t":[1798637697987,0],"d":"samsung-irrml2s4","op":"history.del","text":"ΣΟΦΙΑ"}
+{"t":[1798673698007,0],"d":"samsung-irrml2s4","op":"saved.put","text":"perché","kind":"word","lang":"en","meaning":"why, ещё"}
+{"t":[1798673761000,0],"d":"samsung-irrml2s4","op":"saved.put","text":"niño","kind":"word","lang":"en","meaning":"child"}
+{"t":[1798745882000,0],"d":"samsung-irrml2s4","op":"ai.put","text":"Hauß","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"street and house\"\t\\ 1. Bedeutung"}
+{"t":[1798749541987,0],"d":"samsung-irrml2s4","op":"saved.put","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел)"}

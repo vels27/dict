@@ -1,0 +1,60 @@
+{"t":[1788271555000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"STRASSE","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"street (2)"}
+{"t":[1788340016007,0],"d":"linux-prmqvdqk","op":"saved.del","text":"ΑΣ̈Σ́"}
+{"t":[1788412138987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello, ещё","c":2}
+{"t":[1788592622987,0],"d":"linux-prmqvdqk","op":"saved.del","text":"più"}
+{"t":[1788625082987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"źdźbło","kind":"word","lang":"en","meaning":"blade of grass"}
+{"t":[1788628683000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more (2)","c":1}
+{"t":[1788628743000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел), ещё","c":1}
+{"t":[1788661142987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"カタカナ","kind":"word","lang":"en","meaning":"katakana","c":1}
+{"t":[1788697144000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?” (2)"}
+{"t":[1788783663987,0],"d":"linux-prmqvdqk","op":"saved.del","text":"οδός"}
+{"t":[1788790864000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean, ещё","c":2}
+{"t":[1788855848007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house"}
+{"t":[1788992708000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"カタカナ","kind":"word","lang":"en","meaning":"katakana"}
+{"t":[1789028830007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house (2)","c":1}
+{"t":[1789064951007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1789101012007,0],"d":"linux-prmqvdqk","op":"ai.put","text":"مرحبا","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"hello (2)\"]}"}
+{"t":[1789133473000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ha­us","kind":"word","lang":"ru","meaning":"дом (мягкий перенос)","c":1}
+{"t":[1789209254000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS)"}
+{"t":[1789245253987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram","c":1}
+{"t":[1789245313987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"Tab\there","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Istanbul (2)\"\t\\ 1. Bedeutung"}
+{"t":[1789281316000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"𠮷野家","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"apple\"]}"}
+{"t":[1789288516007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"aufmachen","kind":"word","lang":"en","meaning":"to open, ещё","base":"machen","c":1}
+{"t":[1789472479987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more, ещё","c":2}
+{"t":[1789472601007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":1}
+{"t":[1789537460987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"Haus ","lang":"Russian","section":"context","ver":0,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"дом (неразрывный пробел)\"\t\\ 1. Bedeutung"}
+{"t":[1789605861000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"東京","kind":"word","lang":"en","meaning":"Tokyo","c":2}
+{"t":[1789681525000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"pingüino","kind":"word","lang":"ru","meaning":"пингвин","c":3}
+ 	{"t":[1789685125000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"C:\\Pfad\\Datei","kind":"phrase","lang":"ru","meaning":"путь \\ с обратной косой (2)","c":1} 
+{"t":[1789717525000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел) (2)","c":1}
+{"t":[1789944326987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"كتاب","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"book, ещё"}
+{"t":[1789944388000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"カタカナ","kind":"word","lang":"ru","meaning":"катакана","c":2}
+{"t":[1789947988987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"« Ça va ? »","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"“How are you?” (2)\"\t\\ 1. Bedeutung"}
+{"t":[1789951588987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠"}
+{"t":[1789983991000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul, ещё"}
+{"t":[1790016571007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"più","kind":"word","lang":"en","meaning":"more","c":2}
+{"t":[1790081372987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"съесть","kind":"word","lang":"en","meaning":"to eat up"}
+{"t":[1790117495987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"　日本　","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Япония (идеографический пробел)\"]}"}
+{"t":[1790117615987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"coração","kind":"word","lang":"en","meaning":"heart (2)"}
+{"t":[1790121276007,0],"d":"linux-prmqvdqk","op":"history.del","text":"Übung"}
+{"t":[1790124936000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk","c":1}
+{"t":[1790132198000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji (2)","c":2}
+{"t":[1790276380000,0],"d":"linux-prmqvdqk","op":"history.del","text":"coração"}
+{"t":[1790276439987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"a/b </script> & <b>","lang":"Russian","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"<разметка> & «кавычки»\"\t\\ 1. Bedeutung"}
+{"t":[1790308840000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Er sagte: \"Komm!\"","kind":"phrase","lang":"ru","meaning":"Он сказал: \"Иди!\"","c":1}
+{"t":[1790341241007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city (2)","c":1}
+{"t":[1790380901987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"їжак","kind":"word","lang":"en","meaning":"hedgehog, ещё","c":2}
+{"t":[1790452962007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?"}
+{"t":[1790485425000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today, ещё","c":1}
+{"t":[1790485485000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"niño","kind":"word","lang":"en","meaning":"child","c":1}
+{"t":[1790517887000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"niño","lang":"English","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"child (2)\"\t\\ 1. Bedeutung"}
+{"t":[1790517888000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Hauß","kind":"word","lang":"ru","meaning":"ß (2)"}
+{"t":[1790550288000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Öl","kind":"word","lang":"en","meaning":"oil","c":1}
+{"t":[1790550348000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ılık","kind":"word","lang":"en","meaning":"lukewarm (2)","c":1}
+{"t":[1790582747987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"perché","kind":"word","lang":"en","meaning":"why","c":2}
+{"t":[1790625948000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (NEL, разделитель абзацев)","c":1}
+{"t":[1790759150987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?”","c":1}
+{"t":[1790766411000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"perché","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"translation\":\"why\"}"}
+{"t":[1790770012000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed), ещё","c":1}
+{"t":[1790770013000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more","c":3}
+{"t":[1790802596000,0],"d":"linux-prmqvdqk","op":"saved.del","text":"ёжик"}

@@ -1,0 +1,246 @@
+# Language packs on the device, through the app's own code. kind	pair	input	expected ("a | b": any of them)
+# head: the header (first line before " — ") starts with; mean: the first meanings contain;
+# lang: the language the card picks for a text, "!xx" = named as a language without a pack (pair = answer language);
+# sep: the separable verbs written apart that word by word names ("a, b"; "(none)"); noun: an article and its noun opens as this word ("(phrase)": stays a phrase); tr: the offline translation contains. "?kind": a known gap of the data — checked and shown as GAP, does not fail.
+head	de-ru	Häusern	das Haus (Hauses, мн. Häuser)
+head	de-ru	ging	gehen (geht, ging, ist gegangen)
+head	de-ru	Kinder	das Kind
+head	de-ru	Frau	die Frau
+head	de-ru	Tisch	der Tisch
+head	de-ru	sprach	sprechen
+head	de-ru	Bäume	der Baum
+head	de-ru	hatte	haben
+head	de-ru	gegessen	essen
+head	de-ru	Mädchen	das Mädchen
+head	de-ru	schönsten	schön
+head	de-ru	Zeitungen	die Zeitung
+mean	de-ru	Hund	собака
+mean	de-ru	Buch	книга
+mean	de-ru	schnell	быстр
+mean	de-ru	Gewitter	гроза
+mean	de-ru	aufstehen	вставать
+mean	de-ru	Schmetterling	бабочка
+mean	de-ru	Zeitung	газета
+mean	de-ru	Wald	лес
+mean	de-ru	Stuhl	стул
+mean	de-ru	klein	маленьк
+head	en-ru	went	go (went, gone)
+head	en-ru	children	child
+head	en-ru	mice	mouse
+head	en-ru	taught	teach (taught
+head	en-ru	ran	run (ran, run)
+head	en-ru	geese	goose
+head	en-ru	wrote	write (wrote, written)
+mean	en-ru	dog	собака
+mean	en-ru	book	книга
+mean	en-ru	tree	дерево
+mean	en-ru	happy	счастлив
+mean	en-ru	window	окно
+mean	en-ru	bridge	мост
+mean	en-ru	butterfly	бабочка
+head	de-en	Häuser	das Haus
+head	de-en	ging	gehen (geht, ging, ist gegangen)
+mean	de-en	Hund	dog
+mean	de-en	Baum	tree
+mean	de-en	Kirche	church
+mean	de-en	schnell	fast | quick
+head	en-de	went	go (went, gone)
+noun	de-ru	die Konjugation	Konjugation
+noun	de-ru	Das Haus.	Haus
+noun	de-ru	der Tisch	Tisch
+noun	de-ru	die Häuser	(phrase)
+noun	de-ru	den Tisch	(phrase)
+noun	de-ru	ein Haus	(phrase)
+mean	en-de	dog	Hund
+mean	en-de	house	Haus
+mean	en-de	tree	Baum
+mean	en-de	church	Kirche
+mean	en-de	window	Fenster
+mean	en-de	book	Buch
+head	ru-de	домами	дом
+head	ru-de	книги	книга
+head	ru-de	шёл	идти
+?head	ru-de	детей	ребёнок | дети
+mean	ru-de	собака	Hund
+mean	ru-de	дерево	Baum
+mean	ru-de	окно	Fenster
+mean	ru-de	город	Stadt
+mean	ru-de	читать	lesen
+mean	ru-de	красивый	schön
+lang	ru	Der Hund schläft unter dem Tisch.	de
+lang	ru	Ich habe heute keine Zeit.	de
+lang	ru	She took the book and went home.	en
+lang	ru	The weather is nice today.	en
+lang	ru	Haus	de
+lang	ru	went	en
+lang	ru	Il fait beau aujourd'hui.	fr
+lang	ru	¿Dónde está la biblioteca?	es
+lang	ru	Questa è la mia casa.	!it
+lang	ru	Dzień dobry, jak się masz?	pl
+lang	de	Она взяла книгу и пошла домой.	ru
+lang	de	She took the book and went home.	en
+lang	de	Il fait beau aujourd'hui.	!fr
+lang	en	Der Hund schläft unter dem Tisch.	de
+lang	en	Она взяла книгу и пошла домой.	ru
+tr	de-ru	Der Hund schläft unter dem Tisch.	собака | пёс | пес
+tr	de-ru	Ich habe heute keine Zeit.	времени
+tr	de-ru	Wo ist der Bahnhof?	вокзал | станция
+tr	de-ru	Morgen fahren wir in die Berge.	гор
+tr	en-ru	She took the book and went home.	книг
+tr	en-ru	The weather is nice today.	погода
+tr	en-ru	Where is the train station?	вокзал | станция
+tr	de-en	Der Hund schläft unter dem Tisch.	dog
+tr	de-en	Ich habe heute keine Zeit.	time
+tr	en-de	The dog is sleeping under the table.	Hund
+tr	en-de	Where is the train station?	Bahnhof
+tr	ru-de	Собака спит под столом.	Hund
+tr	ru-de	Где находится вокзал?	Bahnhof
+tr	ru-de	Я читаю интересную книгу.	Buch
+lang	ru	Ich liebe Pizza 🍕 und Kaffee ☕.	de
+tr	en-ru	I love pizza 🍕 and coffee.	пицц
+tr	de-ru	Das ist 𝔄𝔫𝔫𝔞s Buch.	книг
+mean	fr-en	chien	dog
+mean	fr-ru	chien	собака
+mean	es-en	perro	dog
+mean	es-ru	perro	собака
+mean	pl-ru	pies	собака
+mean	it-en	cane	dog
+mean	ru-en	собака	dog
+mean	en-fr	dog	chien
+mean	en-es	dog	perro
+mean	en-pl	dog	pies
+lang	en	Questa è la mia casa.	it
+lang	en	Dit is mijn huis.	nl
+lang	ru	Questa è la mia casa.	!it
+tr	fr-ru	Le chien dort sous la table.	собака | пёс | пес
+tr	es-en	El perro duerme debajo de la mesa.	dog
+tr	pl-ru	Pies śpi pod stołem.	собака | пёс | пес
+tr	ru-en	Собака спит под столом.	dog
+tr	en-fr	The dog is sleeping under the table.	chien
+tr	en-es	The dog is sleeping under the table.	perro
+sep	de-en	Ich mache die Tür zu.	zumachen
+sep	de-en	Sie hörte nicht auf.	aufhören
+sep	de-en	Sie steht jeden Morgen um sechs Uhr auf.	aufstehen
+sep	de-en	Fährst du heute Abend noch bei deiner Mutter vorbei?	vorbeifahren
+sep	de-en	Tauschen Sie sich über dieses Thema aus!	austauschen
+sep	de-en	Ich rufe dich morgen an, wenn ich zu Hause bin.	anrufen
+sep	de-en	Die Himmelsboten, so stellte sich später heraus, waren Meteoriten vom Mars.	herausstellen
+sep	de-en	Die Russen marschierten an und besetzten Karlsbad.	anmarschieren
+sep	de-en	Er gab sein letztes Geld für Süßigkeiten aus.	ausgeben
+sep	de-en	Ich schätze meine Kollegen als sehr zuverlässig ein.	einschätzen
+sep	de-en	Ida zupfte die Spitzen der Fliege aus.	auszupfen
+sep	de-en	Ich mache das für dich zu Hause.	(none)
+sep	de-en	Wir durchfuhren einen Tunnel.	(none)
+sep	de-en	Er kommt aus Berlin.	(none)
+sep	de-en	Er hat einen braunen Burnus an und eine ungeheure Pelzmütze auf, wie ich sie bei Hirten gesehen habe.	anhaben, aufhaben
+sep	de-en	Bodo füllte das Glas mit Wasser auf und trank es mit einem Zug aus.	auffüllen, austrinken
+?sep	de-en	Die Raupe hängt sich an einem Faden auf und puppt sich im Hängen ein.	aufhängen, einpuppen
+sep	de-en	Franz teilt sich sein Taschengeld ein.	einteilen
+sep	de-en	Wenn man die Maden mit Wasser besprüht, krümmen sie sich zusammen.	zusammenkrümmen
+sep	de-en	Er drückte ihnen sein Beileid aus.	ausdrücken
+sep	de-en	Er kam spät an und ging schlafen.	ankommen
+mean	de-ru	die	артикль der: ж. им./вин.
+mean	de-ru	das	артикль der: ср. им./вин.
+mean	de-en	dem	article der: m. dat.
+sep	de-en	Eine große Menge scharte sich nahe der Kirche auf dem Marktplatz zusammen.	zusammenscharen
+sep	de-en	Er fingerte an seiner Krawatte herum.	herumfingern
+sep	de-en	Den ehemaligen Ministerpräsidenten lobte man nach Brüssel weg.	wegloben
+sep	de-en	Vom heftigen Sturm fuhr das Fenster auf.	auffahren
+sep	de-en	Dreh den Wasserhahn ab, der Eimer läuft schon über!	abdrehen, überlaufen
+sep	de-en	Aber er kam von ihm ab, denn er hielt ihn für schwach, wenn nicht gar schwachsinnig.	abkommen
+sep	de-en	Das Wasser aus der Badewanne läuft nur noch sehr langsam ab, weil das Rohr fast vollständig verstopft ist.	ablaufen
+sep	de-en	Im letzten Moment zog er die Maschine hoch, um dem Zusammenprall mit dem anderen Doppeldecker auszuweichen.	hochziehen
+sep	de-en	Das Wasser aus den höhergelegenen Seen strömt dem Atlantik zu.	zuströmen
+?sep	de-en	Wenn man vom Ausland kommt, da lacht man sich krank über die Höflichkeit.	kranklachen
+sep	de-en	Nach Pauls Hochzeitsantrag wandte sich seine Angebetete ab und eilte wortlos davon.	abwenden, davoneilen
+sep	de-en	Als der Armhebel wirkte, schlug er ab.	abschlagen
+sep	de-en	Bei dieser Aktion gehe ich nicht mit, tut mir leid!	leidtun, mitgehen
+sep	de-en	Helene sinkt mit einem spitzen Schrei ohnmächtig im Sessel zusammen.	zusammensinken
+sep	de-en	Der 19-Jährige fuhr ersten Ermittlungen zufolge auch im nächsten Ort deutlich zu schnell in eine Kurve ein.	einfahren
+sep	de-en	Er holte kurz aus und schlug zu.	ausholen, zuschlagen
+sep	de-en	Wir sind unverheiratet, aber wohnen zusammen.	zusammenwohnen
+sep	de-en	Stellen Sie sich an die Wand und nehmen Sie die Schultern zurück.	zurücknehmen
+sep	de-en	Beim Trinkgeld runde ich die Rechnung immer großzügig auf.	aufrunden
+sep	de-en	Oma nahm immer Schmalz und schnitt auch Äpfel in den Rotkohl ein.	einschneiden
+sep	de-en	Da sie Gäste erwarteten, heizten die Meiers das Haus ordentlich durch.	durchheizen
+sep	de-en	Sie reckt das Kinn vor und schaut mich trotzig an.	anschauen, vorrecken
+sep	de-en	Da springt Frauli auf und läuft zu mir her.	aufspringen, herlaufen
+sep	de-en	Sie knotet das Seidenband auf, das die Briefe zusammenhält.	aufknoten
+?sep	de-en	Sammy schaute durch die Dachluke auf die Straße und rutschte dann vorsichtig zurück in Deckung.	zurückrutschen
+sep	de-en	Man sagt, sie spräche dem Alkohol zu.	zusprechen
+sep	de-en	Er täuschte einen Herzinfarkt vor, obwohl er vollkommen gesund war.	vortäuschen
+sep	de-en	In den meisten Strategiespielen nehme ich meine Gegner früher oder später auseinander.	auseinandernehmen
+sep	de-en	Beim Download des vermeintlichen Codecs nistet sich der Trojaner auf dem Computer ein.	einnisten
+sep	de-en	Kämest du noch rechtzeitig vor der Verhandlung mit den Anwälten zusammen, könntet ihr das Thema ja ansprechen.	zusammenkommen
+sep	de-en	Schneide doch bitte die Tüte mit den Gummibärchen auf.	aufschneiden
+sep	de-en	Schnell, ruft die Polizei herbei!	herbeirufen
+sep	de-en	Auch als Tattergreis guckt er noch den hübschen Mädchen nach.	nachgucken
+sep	de-en	Sie warf ihm seinen vergessenen linken Turnschuh nach, als er die Wohnung verließ.	nachwerfen
+sep	de-en	Er brüllte sie an, das sei kein Platz für Mädchen.	anbrüllen
+sep	de-en	Der Löwe schleift seine Beute weg.	wegschleifen
+sep	de-en	Der Tag zog herauf, die dunklen Wolken der Nacht wichen der morgendlichen Dämmerung, die Sterne verschwanden.	heraufziehen
+sep	de-en	Der Sprengmeister leitet die Sprengung ein.	einleiten
+sep	de-en	Vorsichtig strich sie die Haare aus der Nähe der Wunde weg.	wegstreichen
+sep	de-en	Wie konnte das passieren? Denkt dabei mit!	mitdenken
+?sep	de-en	Er hielt den Weg frei von Gestrüpp und Ästen.	freihalten
+sep	de-en	Wir stehen dem Klimawandel gegenüber und müssen mit ihm klarkommen.	gegenüberstehen
+sep	de-en	Sie blinzelte die Überraschung weg. Dann lächelte sie und schüttelte sachte den Kopf.	wegblinzeln
+sep	de-en	Der Kurzhaarschnitt hob ihren schlanken Hals hervor.	hervorheben
+sep	de-en	Der Baum ist in den See gestürzt, nun ragt von ihm nur noch ein Ast hervor.	hervorragen
+sep	de-en	Der Vorarbeiter hält seinem ehemaligen Arbeitskollegen eine Stelle zu.	zuhalten
+sep	de-en	Und dann klappt man die eine Ecke nach hinten um.	umklappen
+sep	de-en	Er rückt den Bauern ein Feld vor.	vorrücken
+?sep	de-en	Das Mädchen stieg im dritten Stock aus, deshalb fuhr er weiter zum vierten.	aussteigen, weiterfahren
+sep	de-en	Ein anderes Auto fuhr über Rot und rauschte in mich rein.	reinrauschen
+sep	de-en	Im Alter lassen die Kräfte nach.	nachlassen
+sep	de-en	Legst du mir noch deine Hausaufgaben vor, bevor du gehst?	vorlegen
+?sep	de-en	Mein Gehalt reicht nicht mal aus, um meine Lebenshaltungskosten zu decken.	ausreichen
+sep	de-en	Sandstürme kommen im Frühling im Norden Chinas häufig vor, oft kommt der Sand aus der Wüste Gobi.	vorkommen
+sep	de-en	Das leuchtete selbst mir ein.	einleuchten
+sep	de-en	Darfst du überhaupt so lange fortbleiben? Das nehme ich mir einfach heraus.	herausnehmen
+sep	de-en	Er wickelte sich aus den Decken aus.	auswickeln
+sep	de-en	Die Konzertbesucher gingen begeistert mit.	mitgehen
+sep	de-en	Die Schlitten kippten um.	umkippen
+sep	de-en	Binde den Finger lieber ab.	abbinden
+sep	de-en	Dieser Sieg stellt den Höhepunkt in seiner Laufbahn dar.	darstellen
+sep	de-en	Schnür mir doch bitte das Mieder auf, ich komme da hinten nicht an.	ankommen, aufschnüren
+sep	de-en	Wir bauen in unserem Garten Gemüse für den Eigenbedarf an.	anbauen
+?sep	de-en	Kasperle blähte sich auf wie ein Fröschlein.	aufblähen
+sep	de-en	Das Kind lief weg, aber der Vater rief es zurück.	weglaufen, zurückrufen
+?sep	de-en	Er zog den Teller zu sich heran und fing an zu essen.	anfangen, heranziehen
+sep	de-en	Jeden Abend schminkt sie sich ab.	abschminken
+sep	de-en	Als Reiseziel schlage ich Stuttgart vor, da kann man viel Spaß haben.	vorschlagen
+?sep	de-en	Der Hund schoss auf den Postboten zu und knurrte ihn an.	anknurren, zuschießen
+sep	de-en	Nach der Brexit-Schlappe trat David Cameron zunächst als Premierminister zurück.	zurücktreten
+sep	de-en	Nach einer 45-minütigen Pause erfolgt die Weiterfahrt um 12.00 bzw. 16.00 Uhr.	(none)
+sep	de-en	Durch vier Zustiftungen erhöhte sich das Stiftungskapital auf 3,2 Mio. Euro.	(none)
+sep	de-en	Dieser Roman – Nobelpreis hin oder her – ist in der deutschen Übersetzung Murks.	(none)
+sep	de-en	Noch bevor der riesige Airbus die deutsch-französische Grenze überflog, schlief er tief und fest.	(none)
+sep	de-en	Als ich den Canyon erreiche, weiß ich, was sie im Dorf mit »nass« meinten.	(none)
+sep	de-en	Es ist, was der Designer Martin Solomon ein »Ganzkörper«-Zeichen nennt.	(none)
+sep	de-en	Die Tür ist zu.	(none)
+sep	de-en	Das Licht ist noch an.	(none)
+sep	de-en	Er übersetzt den Text ins Deutsche.	(none)
+sep	de-en	Sie unterschreibt den Vertrag morgen.	(none)
+sep	de-en	Ich verstehe dich nicht.	(none)
+sep	de-en	Er umarmt seine Mutter.	(none)
+sep	de-en	Es ist schwer, das zu sagen.	(none)
+sep	de-en	Wir fahren mit dem Zug nach Berlin.	(none)
+sep	de-en	Sie wartet seit einer Stunde auf ihn.	(none)
+sep	de-en	Ich habe nichts dagegen.	(none)
+sep	de-en	Er ist mit seinen Freunden ins Kino gegangen.	(none)
+sep	de-en	Das Buch liegt auf dem Tisch.	(none)
+sep	de-en	Sie wohnt bei ihrer Tante.	(none)
+sep	de-en	Er läuft um die Ecke.	(none)
+sep	de-en	Kommst du mit uns oder nicht?	(none)
+sep	de-en	Er hat das Fenster geöffnet.	(none)
+sep	de-en	Sie hat die Tür zugemacht.	(none)
+sep	de-en	Ich will heute früher aufstehen.	(none)
+sep	de-en	Weil er spät ankam, verpasste er den Zug.	(none)
+sep	de-en	Die Kinder spielen draußen im Garten.	(none)
+sep	de-en	Er erzählt eine Geschichte über den Krieg.	(none)
+sep	de-en	Wir haben das Problem gestern besprochen.	(none)
+sep	de-en	Der Zug fährt um acht Uhr ab Hamburg.	(none)
+sep	de-en	Sie vergisst nie, ihre Mutter anzurufen.	(none)
+head	de-ru	Verdammt	verdammt
+head	de-ru	Fertig	fertig

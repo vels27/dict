@@ -1,0 +1,6 @@
+# kind	key	expected — head: the article's first line starts with; mean: it contains
+head	Haus	das Haus
+mean	Haus	house
+mean	gehen	go
+head	die	die — article der: f. nom./acc.
+head	dem	dem — article der: m. dat.

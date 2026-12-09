@@ -1,0 +1,290 @@
+{"t":[1793480401511,1],"d":"mac-7z635lh4","op":"ai.put","text":"Σ","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"sigma\"\t\\ 1. Bedeutung"}
+{"t":[1793480402004,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"ru","meaning":"привет, ещё"}
+{"t":[1793480402504,0],"d":"mac-7z635lh4","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk","c":1}
+{"t":[1793480402512,0],"d":"mac-7z635lh4","op":"saved.del","text":"漢字"}
+{"t":[1793480402993,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana (2)"}
+{"t":[1793480403007,0],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480403507,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480404496,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone), ещё"}
+{"t":[1793480404517,2],"d":"mac-7z635lh4","op":"ai.put","text":"漢字","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"kanji (2)"}
+{"t":[1793480404517,3],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you (2)"}
+{"t":[1793480404520,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480407026,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480408527,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480409028,0],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480409508,0],"d":"mac-7z635lh4","op":"saved.del","text":"größer"}
+{"t":[1793480411029,0],"d":"mac-7z635lh4","op":"history.del","text":"漢字"}
+{"t":[1793480411512,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480411527,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё"}
+{"t":[1793480413029,0],"d":"mac-7z635lh4","op":"saved.del","text":"👍🏽"}
+{"t":[1793480413029,1],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480413518,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you"}
+{"t":[1793480413538,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480414031,0],"d":"mac-7z635lh4","op":"history.seen","text":"não","kind":"word","lang":"en","meaning":"no","c":1}
+{"t":[1793480414031,1],"d":"mac-7z635lh4","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":1}
+{"t":[1793480415034,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no (2)"}
+{"t":[1793480415541,0],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger (2)"}
+{"t":[1793480415541,2],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480416036,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480417527,0],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480418048,0],"d":"mac-7z635lh4","op":"ai.put","text":"ｶﾀｶﾅ","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"half-width katakana\"]}"}
+{"t":[1793480418542,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)"}
+{"t":[1793480418546,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480420035,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480420057,1],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480421051,0],"d":"mac-7z635lh4","op":"ai.put","text":"漢字","lang":"English","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"kanji\"\t\\ 1. Bedeutung"}
+{"t":[1793480421551,0],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger"}
+{"t":[1793480424060,0],"d":"mac-7z635lh4","op":"history.del","text":"👍🏽"}
+{"t":[1793480425042,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no"}
+{"t":[1793480425555,0],"d":"mac-7z635lh4","op":"saved.del","text":"größer"}
+{"t":[1793480425556,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480425563,2],"d":"mac-7z635lh4","op":"history.del","text":"não"}
+{"t":[1793480425565,0],"d":"mac-7z635lh4","op":"history.seen","text":"Häuser","kind":"word","lang":"en","meaning":"houses","base":"Haus","c":1}
+{"t":[1793480425565,1],"d":"mac-7z635lh4","op":"saved.del","text":"👍🏽"}
+{"t":[1793480426066,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no, ещё"}
+{"t":[1793480426566,0],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480426566,2],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma (2)"}
+{"t":[1793480427066,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480427067,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480428050,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480428070,2],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello (2)"}
+{"t":[1793480428070,3],"d":"mac-7z635lh4","op":"ai.put","text":"Gdańsk","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Gdansk\"}"}
+{"t":[1793480428070,4],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480428070,5],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480430058,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480430572,0],"d":"mac-7z635lh4","op":"history.del","text":"Häuser"}
+{"t":[1793480431572,2],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480433574,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"ru","meaning":"дома, ещё"}
+{"t":[1793480435575,0],"d":"mac-7z635lh4","op":"ai.put","text":"السلام عليكم","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"Peace be upon you"}
+{"t":[1793480436075,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480438064,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)"}
+{"t":[1793480438085,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480439085,1],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480439580,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480440571,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480441091,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480441091,2],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480441091,3],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480441575,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480442588,0],"d":"mac-7z635lh4","op":"history.seen","text":"Gdańsk","kind":"word","lang":"ru","meaning":"Гданьск, ещё","c":2}
+{"t":[1793480443088,0],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you, ещё","c":1}
+{"t":[1793480444589,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480445589,1],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480446092,0],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger, ещё"}
+{"t":[1793480446592,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480448092,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480449099,0],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!"}
+{"t":[1793480449099,1],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480449099,2],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480449603,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480453605,0],"d":"mac-7z635lh4","op":"history.seen","text":"größer","kind":"word","lang":"en","meaning":"bigger, ещё","base":"groß","c":1}
+{"t":[1793480456094,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480457595,0],"d":"mac-7z635lh4","op":"history.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480458608,1],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello (2)"}
+{"t":[1793480459617,1],"d":"mac-7z635lh4","op":"history.del","text":"漢字"}
+{"t":[1793480461101,0],"d":"mac-7z635lh4","op":"ai.put","text":"السلام عليكم","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Peace be upon you\"]}"}
+{"t":[1793480461615,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480462116,1],"d":"mac-7z635lh4","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":1}
+{"t":[1793480462603,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480462623,1],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480462623,2],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480462623,3],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480465110,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480465123,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480465623,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you (2)"}
+{"t":[1793480466124,0],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480466127,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480466630,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you"}
+{"t":[1793480466638,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma (2)"}
+{"t":[1793480466639,2],"d":"mac-7z635lh4","op":"ai.put","text":"ｶﾀｶﾅ","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"half-width katakana\"}"}
+{"t":[1793480468134,0],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":1}
+{"t":[1793480469141,0],"d":"mac-7z635lh4","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":1}
+{"t":[1793480469643,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480470123,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana"}
+{"t":[1793480470624,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480470625,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana"}
+{"t":[1793480471147,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480471640,3],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk"}
+{"t":[1793480472652,0],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!, ещё"}
+{"t":[1793480473659,0],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480473661,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480473661,1],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480474142,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no, ещё"}
+{"t":[1793480474162,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480474163,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480475144,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480475665,3],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480477161,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё"}
+{"t":[1793480477665,1],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello, ещё"}
+{"t":[1793480478666,1],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480479677,1],"d":"mac-7z635lh4","op":"history.seen","text":"não","kind":"word","lang":"en","meaning":"no, ещё","c":1}
+{"t":[1793480480179,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)"}
+{"t":[1793480480179,1],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":1}
+{"t":[1793480480181,0],"d":"mac-7z635lh4","op":"saved.del","text":"größer"}
+{"t":[1793480480181,1],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480481182,0],"d":"mac-7z635lh4","op":"history.del","text":"Häuser"}
+{"t":[1793480481683,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё"}
+{"t":[1793480482664,0],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":2}
+{"t":[1793480483178,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480484185,0],"d":"mac-7z635lh4","op":"history.del","text":"Gdańsk"}
+{"t":[1793480484678,0],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger"}
+{"t":[1793480484678,1],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger"}
+{"t":[1793480485185,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480486187,0],"d":"mac-7z635lh4","op":"saved.del","text":"👍🏽"}
+{"t":[1793480486187,1],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger"}
+{"t":[1793480487690,0],"d":"mac-7z635lh4","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!, ещё","c":1}
+{"t":[1793480492195,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480493196,0],"d":"mac-7z635lh4","op":"history.del","text":"👍🏽"}
+{"t":[1793480494696,0],"d":"mac-7z635lh4","op":"history.seen","text":"Σ","kind":"word","lang":"en","meaning":"sigma","c":1}
+{"t":[1793480494697,0],"d":"mac-7z635lh4","op":"history.del","text":"não"}
+{"t":[1793480497705,2],"d":"mac-7z635lh4","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1793480498198,0],"d":"mac-7z635lh4","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul (2)","c":1}
+{"t":[1793480500188,0],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!"}
+{"t":[1793480502208,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma, ещё"}
+{"t":[1793480502695,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no (2)"}
+{"t":[1793480502710,0],"d":"mac-7z635lh4","op":"ai.put","text":"größer","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"bigger\"\t\\ 1. Bedeutung"}
+{"t":[1793480502719,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480503214,0],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you, ещё","c":3}
+{"t":[1793480504215,0],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480504223,1],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!"}
+{"t":[1793480504224,0],"d":"mac-7z635lh4","op":"history.seen","text":"Häuser","kind":"word","lang":"en","meaning":"houses","base":"Haus","c":1}
+{"t":[1793480504724,0],"d":"mac-7z635lh4","op":"ai.put","text":"漢字","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"kanji\"\t\\ 1. Bedeutung"}
+{"t":[1793480505217,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480505717,0],"d":"mac-7z635lh4","op":"history.del","text":"漢字"}
+{"t":[1793480506204,0],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480506725,1],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you, ещё","c":4}
+{"t":[1793480507219,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480507719,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480510221,0],"d":"mac-7z635lh4","op":"history.del","text":"İSTANBUL"}
+{"t":[1793480510728,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk"}
+{"t":[1793480511721,1],"d":"mac-7z635lh4","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":5}
+{"t":[1793480512729,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk"}
+{"t":[1793480513230,0],"d":"mac-7z635lh4","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger, ещё"}
+{"t":[1793480513711,0],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)"}
+{"t":[1793480516231,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480516740,1],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480517740,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480517740,1],"d":"mac-7z635lh4","op":"history.del","text":"Gdańsk"}
+{"t":[1793480518240,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no"}
+{"t":[1793480520250,5],"d":"mac-7z635lh4","op":"history.del","text":"¡Hola, amigo!"}
+{"t":[1793480520747,0],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480520748,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480521748,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480522248,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480522759,1],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480523757,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no, ещё"}
+{"t":[1793480523761,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana"}
+{"t":[1793480527265,0],"d":"mac-7z635lh4","op":"history.del","text":"¡Hola, amigo!"}
+{"t":[1793480527765,0],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!"}
+{"t":[1793480528272,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480529753,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480529768,1],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses (2)"}
+{"t":[1793480530771,0],"d":"mac-7z635lh4","op":"saved.del","text":"👍🏽"}
+{"t":[1793480531279,0],"d":"mac-7z635lh4","op":"history.del","text":"Gdańsk"}
+{"t":[1793480532275,0],"d":"mac-7z635lh4","op":"history.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480533284,2],"d":"mac-7z635lh4","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)","c":1}
+{"t":[1793480535282,0],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!"}
+{"t":[1793480536283,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you"}
+{"t":[1793480536772,0],"d":"mac-7z635lh4","op":"ai.put","text":"Gdańsk","lang":"English","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"Gdansk\"\t\\ 1. Bedeutung"}
+{"t":[1793480537773,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you (2)"}
+{"t":[1793480538273,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no, ещё"}
+{"t":[1793480538786,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji"}
+{"t":[1793480539293,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480540293,0],"d":"mac-7z635lh4","op":"history.seen","text":"Σ","kind":"word","lang":"en","meaning":"sigma","c":1}
+{"t":[1793480540293,1],"d":"mac-7z635lh4","op":"history.del","text":"مرحبا"}
+{"t":[1793480540293,2],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480542293,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480543294,1],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480543301,1],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma, ещё"}
+{"t":[1793480544802,0],"d":"mac-7z635lh4","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1793480545304,1],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk"}
+{"t":[1793480545800,0],"d":"mac-7z635lh4","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!","c":1}
+{"t":[1793480549809,0],"d":"mac-7z635lh4","op":"history.del","text":"Gdańsk"}
+{"t":[1793480550296,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma, ещё"}
+{"t":[1793480551314,1],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480551314,2],"d":"mac-7z635lh4","op":"saved.del","text":"👍🏽"}
+{"t":[1793480551821,2],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480552322,0],"d":"mac-7z635lh4","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":1}
+{"t":[1793480552803,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone), ещё"}
+{"t":[1793480552824,0],"d":"mac-7z635lh4","op":"saved.del","text":"漢字"}
+{"t":[1793480552824,1],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480553325,0],"d":"mac-7z635lh4","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)","c":1}
+{"t":[1793480554307,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480554827,0],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480558321,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480559325,0],"d":"mac-7z635lh4","op":"history.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480559826,0],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793480560826,1],"d":"mac-7z635lh4","op":"history.del","text":"مرحبا"}
+{"t":[1793480561816,0],"d":"mac-7z635lh4","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk","c":1}
+{"t":[1793480562336,2],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480562336,3],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё"}
+{"t":[1793480562836,1],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480563331,0],"d":"mac-7z635lh4","op":"history.del","text":"漢字"}
+{"t":[1793480563819,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480564336,0],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480564843,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana"}
+{"t":[1793480566324,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no (2)"}
+{"t":[1793480566325,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480568848,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480569342,0],"d":"mac-7z635lh4","op":"saved.del","text":"größer"}
+{"t":[1793480569342,1],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1793480571353,1],"d":"mac-7z635lh4","op":"saved.del","text":"Häuser"}
+{"t":[1793480572356,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello (2)"}
+{"t":[1793480572356,1],"d":"mac-7z635lh4","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma (2)"}
+{"t":[1793480572861,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"ru","meaning":"Мир вам"}
+{"t":[1793480576843,1],"d":"mac-7z635lh4","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses (2)"}
+{"t":[1793480576864,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello, ещё"}
+{"t":[1793480576864,1],"d":"mac-7z635lh4","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793480576864,2],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480577360,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480577362,0],"d":"mac-7z635lh4","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul","c":1}
+{"t":[1793480577370,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480577370,1],"d":"mac-7z635lh4","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk"}
+{"t":[1793480577864,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"ru","meaning":"класс (тон кожи), ещё"}
+{"t":[1793480578864,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)"}
+{"t":[1793480580875,2],"d":"mac-7z635lh4","op":"history.del","text":"Häuser"}
+{"t":[1793480581869,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480581877,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480583371,0],"d":"mac-7z635lh4","op":"saved.put","text":"👍🏽","kind":"word","lang":"ru","meaning":"класс (тон кожи)"}
+{"t":[1793480583859,0],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480583860,0],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480584362,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480585363,0],"d":"mac-7z635lh4","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana"}
+{"t":[1793480585376,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"ru","meaning":"нет, ещё"}
+{"t":[1793480586878,1],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello"}
+{"t":[1793480586878,2],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480586882,0],"d":"mac-7z635lh4","op":"history.del","text":"größer"}
+{"t":[1793480587369,0],"d":"mac-7z635lh4","op":"saved.del","text":"مرحبا"}
+{"t":[1793480587371,0],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480587390,1],"d":"mac-7z635lh4","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1793480587390,2],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793480587393,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no"}
+{"t":[1793480587393,1],"d":"mac-7z635lh4","op":"ai.put","text":"não","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"no, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793480587894,2],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!, ещё"}
+{"t":[1793480587897,0],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello (2)"}
+{"t":[1793480588898,0],"d":"mac-7z635lh4","op":"ai.put","text":"السلام عليكم","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Peace be upon you\"]}"}
+{"t":[1793480588899,2],"d":"mac-7z635lh4","op":"saved.del","text":"ｶﾀｶﾅ"}
+{"t":[1793480588901,1],"d":"mac-7z635lh4","op":"saved.del","text":"Σ"}
+{"t":[1793480588901,2],"d":"mac-7z635lh4","op":"ai.put","text":"Häuser","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"houses, ещё\"}"}
+{"t":[1793480589402,0],"d":"mac-7z635lh4","op":"saved.put","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы"}
+{"t":[1793480592899,0],"d":"mac-7z635lh4","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё","c":1}
+{"t":[1793480593399,0],"d":"mac-7z635lh4","op":"history.del","text":"👍🏽"}
+{"t":[1793480593901,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul (2)"}
+{"t":[1793480593901,1],"d":"mac-7z635lh4","op":"history.del","text":"👍🏽"}
+{"t":[1793480593902,1],"d":"mac-7z635lh4","op":"saved.del","text":"Gdańsk"}
+{"t":[1793480593903,0],"d":"mac-7z635lh4","op":"ai.put","text":"漢字","lang":"English","section":"analysis","ver":3,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"kanji\"\t\\ 1. Bedeutung"}
+{"t":[1793480594904,2],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no"}
+{"t":[1793480594904,4],"d":"mac-7z635lh4","op":"saved.put","text":"مرحبا","kind":"word","lang":"en","meaning":"hello, ещё"}
+{"t":[1793480595913,0],"d":"mac-7z635lh4","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793480595913,1],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480596907,0],"d":"mac-7z635lh4","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul (2)"}
+{"t":[1793480597414,1],"d":"mac-7z635lh4","op":"saved.del","text":"não"}
+{"t":[1793480597909,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no (2)"}
+{"t":[1793480598918,0],"d":"mac-7z635lh4","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you"}
+{"t":[1793480598918,2],"d":"mac-7z635lh4","op":"history.del","text":"İSTANBUL"}
+{"t":[1793480599921,0],"d":"mac-7z635lh4","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793480601422,0],"d":"mac-7z635lh4","op":"ai.put","text":"İSTANBUL","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Istanbul\"]}"}
+{"t":[1793480601422,1],"d":"mac-7z635lh4","op":"saved.put","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!, ещё"}
+{"t":[1793480601923,0],"d":"mac-7z635lh4","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no"}
+{"t":[1793480601923,1],"d":"mac-7z635lh4","op":"history.seen","text":"größer","kind":"word","lang":"en","meaning":"bigger (2)","base":"groß","c":1}
+{"t":[1793480602425,0],"d":"mac-7z635lh4","op":"history.del","text":"👍🏽"}

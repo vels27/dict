@@ -1,0 +1,12 @@
+[submodule "app/src/main/cpp/bergamot"]
+	path = app/src/main/cpp/bergamot
+	url = https://github.com/niedev/bergamot-translator.git
+[submodule "app/src/main/cpp/fasttext"]
+	path = app/src/main/cpp/fasttext
+	url = https://github.com/facebookresearch/fastText.git
+[submodule "app/src/main/cpp/llama"]
+	path = app/src/main/cpp/llama
+	url = https://github.com/ggml-org/llama.cpp
+[submodule "app/src/main/cpp/pcre2"]
+	path = app/src/main/cpp/pcre2
+	url = https://github.com/PCRE2Project/pcre2.git

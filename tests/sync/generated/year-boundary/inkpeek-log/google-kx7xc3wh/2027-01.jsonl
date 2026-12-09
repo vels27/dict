@@ -1,0 +1,266 @@
+{"t":[1798763101087,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Com'è bello!","kind":"phrase","lang":"en","meaning":"How beautiful! (2)","c":1}
+{"t":[1798763102187,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk, ещё"}
+{"t":[1798763105587,0],"d":"google-kx7xc3wh","op":"saved.put","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today, ещё"}
+{"t":[1798763108800,0],"d":"google-kx7xc3wh","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger, ещё"}
+{"t":[1798763110900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"en","meaning":"I close the door!","c":1}
+{"t":[1798763111887,0],"d":"google-kx7xc3wh","op":"history.del","text":"日本語"}
+{"t":[1798763113900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"οδός","kind":"word","lang":"en","meaning":"street, ещё","c":1}
+{"t":[1798763115907,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Haus 🏠","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"no (2)"}
+{"t":[1798763116087,0],"d":"google-kx7xc3wh","op":"ai.put","text":"日本語","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"Japanese"}
+{"t":[1798763119100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ひらがな","kind":"word","lang":"en","meaning":"hiragana","c":1}
+{"t":[1798763121187,0],"d":"google-kx7xc3wh","op":"history.seen","text":"corazón","kind":"word","lang":"en","meaning":"heart, ещё","c":1}
+{"t":[1798763121307,0],"d":"google-kx7xc3wh","op":"saved.put","text":"дом","kind":"word","lang":"en","meaning":"house, ещё"}
+{"t":[1798763121407,0],"d":"google-kx7xc3wh","op":"history.seen","text":"東京","kind":"word","lang":"en","meaning":"Tokyo","c":1}
+{"t":[1798763124700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":1}
+{"t":[1798763124700,1],"d":"google-kx7xc3wh","op":"ai.put","text":"ｶﾀｶﾅ","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Japanese, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1798763125807,0],"d":"google-kx7xc3wh","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul","c":1}
+{"t":[1798763127000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?” (2)","c":1}
+{"t":[1798763128100,0],"d":"google-kx7xc3wh","op":"ai.put","text":"corazón","lang":"English","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"heart\"\t\\ 1. Bedeutung"}
+{"t":[1798763128187,0],"d":"google-kx7xc3wh","op":"history.seen","text":"STRASSE","kind":"word","lang":"en","meaning":"street","c":1}
+{"t":[1798763132407,0],"d":"google-kx7xc3wh","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello (2)","c":1}
+{"t":[1798763133607,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello","c":1}
+{"t":[1798763134687,0],"d":"google-kx7xc3wh","op":"history.seen","text":"corazón","kind":"word","lang":"en","meaning":"heart","c":2}
+{"t":[1798763136800,0],"d":"google-kx7xc3wh","op":"saved.del","text":"ひらがな"}
+{"t":[1798763139007,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Übung"}
+{"t":[1798763146100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ılık","kind":"word","lang":"en","meaning":"lukewarm","c":1}
+{"t":[1798763146387,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"Hello"}
+{"t":[1798763147487,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Übung"}
+{"t":[1798763148700,0],"d":"google-kx7xc3wh","op":"history.del","text":"ёжик"}
+{"t":[1798763148800,0],"d":"google-kx7xc3wh","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":2}
+{"t":[1798763150087,0],"d":"google-kx7xc3wh","op":"saved.put","text":"città","kind":"word","lang":"en","meaning":"city (2)"}
+{"t":[1798763151100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more, ещё","c":1}
+{"t":[1798763151200,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Σ","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"Thank you! (2)\"\t\\ 1. Bedeutung"}
+{"t":[1798763151200,1],"d":"google-kx7xc3wh","op":"saved.put","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more, ещё"}
+{"t":[1798763151200,2],"d":"google-kx7xc3wh","op":"saved.put","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more"}
+{"t":[1798763151287,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Ich mache die Tür zu!","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"I close the door!\"}"}
+{"t":[1798763153307,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening, ещё","c":1}
+{"t":[1798763155300,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Öl","lang":"English","section":"offline-de","ver":-1532418720,"model":"bergamot","answer":"oil"}
+{"t":[1798763156307,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ｶﾀｶﾅ","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Japanese\"\t\\ 1. Bedeutung"}
+{"t":[1798763157400,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Добрий вечір"}
+{"t":[1798763158407,0],"d":"google-kx7xc3wh","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":1}
+{"t":[1798763160487,0],"d":"google-kx7xc3wh","op":"ai.put","text":"漢字","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"kanji, ещё\"}"}
+{"t":[1798763160600,0],"d":"google-kx7xc3wh","op":"history.seen","text":"GROẞ","kind":"word","lang":"en","meaning":"big","c":1}
+{"t":[1798763160607,0],"d":"google-kx7xc3wh","op":"ai.put","text":"café","lang":"Russian","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"улица\"\t\\ 1. Bedeutung"}
+{"t":[1798763160687,0],"d":"google-kx7xc3wh","op":"history.seen","text":"كتاب","kind":"word","lang":"ru","meaning":"книга","c":1}
+{"t":[1798763164907,0],"d":"google-kx7xc3wh","op":"saved.put","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?"}
+{"t":[1798763166000,0],"d":"google-kx7xc3wh","op":"saved.put","text":"👨‍👩‍👧","kind":"word","lang":"en","meaning":"family"}
+{"t":[1798763167100,0],"d":"google-kx7xc3wh","op":"ai.put","text":"größer","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"bigger, ещё"}
+{"t":[1798763167100,1],"d":"google-kx7xc3wh","op":"ai.put","text":"οδός","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"street\",\"ещё\"]}"}
+{"t":[1798763167200,0],"d":"google-kx7xc3wh","op":"ai.put","text":"łódź","lang":"English","section":"analysis","ver":2071311475,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"boat\"\t\\ 1. Bedeutung"}
+{"t":[1798763167300,0],"d":"google-kx7xc3wh","op":"saved.put","text":"😀","kind":"word","lang":"ru","meaning":"улыбка"}
+{"t":[1798763170407,0],"d":"google-kx7xc3wh","op":"saved.put","text":"ёжик","kind":"word","lang":"en","meaning":"hedgehog"}
+{"t":[1798763174607,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ґанок","kind":"word","lang":"en","meaning":"porch","c":1}
+{"t":[1798763174607,1],"d":"google-kx7xc3wh","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street, ещё","c":1}
+{"t":[1798763174607,2],"d":"google-kx7xc3wh","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street","c":2}
+{"t":[1798763174607,3],"d":"google-kx7xc3wh","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1798763174687,0],"d":"google-kx7xc3wh","op":"saved.del","text":"ひらがな"}
+{"t":[1798763175907,0],"d":"google-kx7xc3wh","op":"history.seen","text":"съесть","kind":"word","lang":"en","meaning":"to eat up","base":"есть","c":1}
+{"t":[1798763178100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house","c":1}
+{"t":[1798763178200,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?","c":1}
+{"t":[1798763178307,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Übung","kind":"word","lang":"en","meaning":"exercise (2)","c":1}
+{"t":[1798763182400,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Wie geht's?","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"How are you?, ещё"}
+{"t":[1798763182407,0],"d":"google-kx7xc3wh","op":"history.del","text":"Öl"}
+{"t":[1798763183487,0],"d":"google-kx7xc3wh","op":"ai.put","text":"cœur","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"sigma\"}"}
+{"t":[1798763186507,0],"d":"google-kx7xc3wh","op":"saved.put","text":"ёжик","kind":"word","lang":"en","meaning":"hedgehog"}
+{"t":[1798763187487,0],"d":"google-kx7xc3wh","op":"history.del","text":"İSTANBUL"}
+{"t":[1798763188487,0],"d":"google-kx7xc3wh","op":"history.del","text":"¡Hola, amigo!"}
+{"t":[1798763189487,0],"d":"google-kx7xc3wh","op":"history.seen","text":"STRASSE","kind":"word","lang":"en","meaning":"street, ещё","c":2}
+{"t":[1798763190707,0],"d":"google-kx7xc3wh","op":"ai.put","text":"« Ça va ? »","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"“How are you?”\",\"ещё\"]}"}
+{"t":[1798763190800,0],"d":"google-kx7xc3wh","op":"saved.put","text":"corazón","kind":"word","lang":"en","meaning":"heart (2)"}
+{"t":[1798763192007,0],"d":"google-kx7xc3wh","op":"saved.put","text":"사랑해요","kind":"phrase","lang":"en","meaning":"I love you"}
+{"t":[1798763192107,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street","c":1}
+{"t":[1798763192107,1],"d":"google-kx7xc3wh","op":"ai.put","text":"οδός","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"translation\":\"street, ещё\"}"}
+{"t":[1798763193100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Häuser","kind":"word","lang":"en","meaning":"houses","base":"Haus","c":1}
+{"t":[1798763193100,1],"d":"google-kx7xc3wh","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat","c":1}
+{"t":[1798763194187,0],"d":"google-kx7xc3wh","op":"history.del","text":"¿Qué tal?"}
+{"t":[1798763194207,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Übung","kind":"word","lang":"en","meaning":"exercise (2)","c":2}
+{"t":[1798763195400,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Ǆemal"}
+{"t":[1798763196387,0],"d":"google-kx7xc3wh","op":"history.seen","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?","c":1}
+{"t":[1798763198507,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello","c":2}
+{"t":[1798763199500,0],"d":"google-kx7xc3wh","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin","c":1}
+{"t":[1798763202587,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"en","meaning":"Good evening! (2)","c":1}
+{"t":[1798763203700,0],"d":"google-kx7xc3wh","op":"saved.put","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you."}
+{"t":[1798763203807,0],"d":"google-kx7xc3wh","op":"history.del","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ"}
+{"t":[1798763206100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"ru","meaning":"Спасибо!","c":1}
+{"t":[1798763206200,0],"d":"google-kx7xc3wh","op":"saved.del","text":"źdźbło"}
+{"t":[1798763207400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you.","c":1}
+{"t":[1798763207507,0],"d":"google-kx7xc3wh","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you., ещё","c":2}
+{"t":[1798763212600,0],"d":"google-kx7xc3wh","op":"ai.put","text":"😀","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"grin"}
+{"t":[1798763212800,0],"d":"google-kx7xc3wh","op":"ai.put","text":"İstanbul","lang":"English","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"child\"\t\\ 1. Bedeutung"}
+{"t":[1798763212800,1],"d":"google-kx7xc3wh","op":"ai.put","text":"Σ","lang":"English","section":"analysis","ver":3,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"sigma\"\t\\ 1. Bedeutung"}
+{"t":[1798763213787,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street","c":1}
+{"t":[1798763214100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"coração","kind":"word","lang":"en","meaning":"heart","c":1}
+{"t":[1798763215100,0],"d":"google-kx7xc3wh","op":"ai.put","text":"più","lang":"English","section":"analysis","ver":2071311475,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"houses\"\t\\ 1. Bedeutung"}
+{"t":[1798763216400,0],"d":"google-kx7xc3wh","op":"history.del","text":"Käse"}
+{"t":[1798763217500,0],"d":"google-kx7xc3wh","op":"history.seen","text":"съесть","kind":"word","lang":"en","meaning":"to eat up, ещё","base":"есть","c":2}
+{"t":[1798763217707,0],"d":"google-kx7xc3wh","op":"history.seen","text":"garçon","kind":"word","lang":"en","meaning":"boy (2)","c":1}
+{"t":[1798763219100,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Wie geht's?","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"How are you?"}
+{"t":[1798763224287,0],"d":"google-kx7xc3wh","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1798763224400,0],"d":"google-kx7xc3wh","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1798763227607,0],"d":"google-kx7xc3wh","op":"history.del","text":"aujourd'hui"}
+{"t":[1798763227700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":1}
+{"t":[1798763227787,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Straße"}
+{"t":[1798763227900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Mädchen","kind":"word","lang":"en","meaning":"girl","c":1}
+{"t":[1798763229900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"aufmachen","kind":"word","lang":"en","meaning":"to open, ещё","base":"machen","c":1}
+{"t":[1798763231900,0],"d":"google-kx7xc3wh","op":"ai.put","text":"🇩🇪","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"hedgehog (2)"}
+{"t":[1798763232000,0],"d":"google-kx7xc3wh","op":"saved.put","text":"garçon","kind":"word","lang":"en","meaning":"boy"}
+{"t":[1798763232087,0],"d":"google-kx7xc3wh","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer","c":1}
+{"t":[1798763234400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"en","meaning":"I close the door!","c":2}
+{"t":[1798763234407,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ёжик","kind":"word","lang":"en","meaning":"hedgehog","c":1}
+{"t":[1798763235400,0],"d":"google-kx7xc3wh","op":"ai.put","text":"مرحبا","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"hello\"\t\\ 1. Bedeutung"}
+{"t":[1798763237400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"café","kind":"word","lang":"en","meaning":"coffee, ещё","c":1}
+{"t":[1798763237400,1],"d":"google-kx7xc3wh","op":"ai.put","text":"дом","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"house"}
+{"t":[1798763237400,2],"d":"google-kx7xc3wh","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"en","meaning":"Good evening!, ещё","c":2}
+{"t":[1798763238400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΣΟΦΙΑ","kind":"word","lang":"en","meaning":"wisdom","c":1}
+{"t":[1798763239507,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"translation\":\"street and house\"}"}
+{"t":[1798763239700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street","c":2}
+{"t":[1798763239787,0],"d":"google-kx7xc3wh","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1798763239787,1],"d":"google-kx7xc3wh","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today, ещё","c":1}
+{"t":[1798763240807,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Добрий вечір"}
+{"t":[1798763240907,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Wie geht's?","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"How are you?, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1798763243900,0],"d":"google-kx7xc3wh","op":"ai.put","text":"aufmachen","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"to open, ещё\"}"}
+{"t":[1798763245000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening (2)","c":2}
+{"t":[1798763247300,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ｶﾀｶﾅ","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Japanese\"]}"}
+{"t":[1798763248300,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)"}
+{"t":[1798763249400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"łódź","kind":"word","lang":"ru","meaning":"лодка","c":2}
+{"t":[1798763249500,0],"d":"google-kx7xc3wh","op":"saved.del","text":"pingüino"}
+{"t":[1798763249600,0],"d":"google-kx7xc3wh","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you.","c":3}
+{"t":[1798763250607,0],"d":"google-kx7xc3wh","op":"history.seen","text":"𠮷野家","kind":"word","lang":"en","meaning":"Yoshinoya","c":1}
+{"t":[1798763251600,0],"d":"google-kx7xc3wh","op":"ai.put","text":"مرحبا","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"hello (2)"}
+{"t":[1798763252707,0],"d":"google-kx7xc3wh","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello","c":2}
+{"t":[1798763253807,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ılık","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"lukewarm (2)"}
+{"t":[1798763254907,0],"d":"google-kx7xc3wh","op":"ai.put","text":"più","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"more\"}"}
+{"t":[1798763256087,0],"d":"google-kx7xc3wh","op":"history.seen","text":"🇩🇪","kind":"word","lang":"en","meaning":"flag of Germany","c":1}
+{"t":[1798763257087,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house (2)","c":1}
+{"t":[1798763257300,0],"d":"google-kx7xc3wh","op":"history.seen","text":"cœur","kind":"word","lang":"en","meaning":"heart (2)","c":1}
+{"t":[1798763258600,0],"d":"google-kx7xc3wh","op":"saved.del","text":"« Ça va ? »"}
+{"t":[1798763258707,0],"d":"google-kx7xc3wh","op":"ai.put","text":"東京","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Tokyo\"]}"}
+{"t":[1798763258800,0],"d":"google-kx7xc3wh","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":1}
+{"t":[1798763259800,0],"d":"google-kx7xc3wh","op":"ai.put","text":"niño","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Djemal, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1798763259907,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house","c":2}
+{"t":[1798763260100,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Straße","kind":"word","lang":"en","meaning":"street"}
+{"t":[1798763262200,0],"d":"google-kx7xc3wh","op":"history.seen","text":"дом","kind":"word","lang":"en","meaning":"house (2)","c":1}
+{"t":[1798763263300,0],"d":"google-kx7xc3wh","op":"history.seen","text":"élève","kind":"word","lang":"en","meaning":"pupil (2)","base":"élever","c":1}
+{"t":[1798763263307,0],"d":"google-kx7xc3wh","op":"ai.put","text":"não","lang":"English","section":"context","ver":0,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"no\"\t\\ 1. Bedeutung"}
+{"t":[1798763266400,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠"}
+{"t":[1798763266487,0],"d":"google-kx7xc3wh","op":"history.seen","text":"cœur","kind":"word","lang":"en","meaning":"heart, ещё","c":2}
+{"t":[1798763267487,0],"d":"google-kx7xc3wh","op":"saved.put","text":"pingüino","kind":"word","lang":"en","meaning":"penguin"}
+{"t":[1798763267587,0],"d":"google-kx7xc3wh","op":"ai.put","text":"não","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"no\"\t\\ 1. Bedeutung"}
+{"t":[1798763270807,0],"d":"google-kx7xc3wh","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer, ещё","c":2}
+{"t":[1798763270900,0],"d":"google-kx7xc3wh","op":"ai.put","text":"İSTANBUL","lang":"English","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Istanbul, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1798763273000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":3}
+{"t":[1798763275100,0],"d":"google-kx7xc3wh","op":"saved.put","text":"niño","kind":"word","lang":"en","meaning":"child"}
+{"t":[1798763275207,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street, ещё","c":3}
+{"t":[1798763276187,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Käse","kind":"word","lang":"ru","meaning":"der Käse — сыр (2)","c":1}
+{"t":[1798763277200,0],"d":"google-kx7xc3wh","op":"history.seen","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?","c":2}
+{"t":[1798763277300,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Fuß","kind":"word","lang":"en","meaning":"foot (2)"}
+{"t":[1798763278287,0],"d":"google-kx7xc3wh","op":"history.seen","text":"não","kind":"word","lang":"en","meaning":"no","c":1}
+{"t":[1798763278300,0],"d":"google-kx7xc3wh","op":"saved.put","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1798763280387,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you! (2)","c":2}
+{"t":[1798763281400,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Fuß","kind":"word","lang":"en","meaning":"foot (2)"}
+{"t":[1798763281507,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Σ","kind":"word","lang":"en","meaning":"sigma","c":1}
+{"t":[1798763281507,1],"d":"google-kx7xc3wh","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram","c":1}
+{"t":[1798763281507,2],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"ru","meaning":"улица и дом","c":1}
+{"t":[1798763282000,0],"d":"google-kx7xc3wh","op":"saved.del","text":"👍🏽"}
+{"t":[1798763286187,0],"d":"google-kx7xc3wh","op":"saved.put","text":"źdźbło","kind":"word","lang":"en","meaning":"blade of grass, ещё"}
+{"t":[1798763288207,0],"d":"google-kx7xc3wh","op":"ai.put","text":"한국어","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"Korean (2)"}
+{"t":[1798763288400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin","c":2}
+{"t":[1798763289500,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Ǆemal"}
+{"t":[1798763290600,0],"d":"google-kx7xc3wh","op":"ai.put","text":"مرحبا","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"hello\"}"}
+{"t":[1798763291900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Öl","kind":"word","lang":"en","meaning":"oil (2)","c":1}
+{"t":[1798763294207,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ひらがな","lang":"English","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"hiragana (2)\"\t\\ 1. Bedeutung"}
+{"t":[1798763295207,0],"d":"google-kx7xc3wh","op":"history.seen","text":"źdźbło","kind":"word","lang":"en","meaning":"blade of grass, ещё","c":1}
+{"t":[1798763296400,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠"}
+{"t":[1798763296700,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"analysis","ver":3,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"street and house\"\t\\ 1. Bedeutung"}
+{"t":[1798763297800,0],"d":"google-kx7xc3wh","op":"ai.put","text":"漢字","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"kanji\"]}"}
+{"t":[1798763299087,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"ru","meaning":"Добрый вечер (2)","c":3}
+{"t":[1798763301200,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese (2)","c":2}
+{"t":[1798763302187,0],"d":"google-kx7xc3wh","op":"saved.put","text":"café","kind":"word","lang":"en","meaning":"coffee"}
+{"t":[1798763306300,0],"d":"google-kx7xc3wh","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1798763307307,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot","c":1}
+{"t":[1798763307400,0],"d":"google-kx7xc3wh","op":"ai.put","text":"👨‍👩‍👧","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"family"}
+{"t":[1798763308400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"😀","kind":"word","lang":"en","meaning":"grin (2)","c":1}
+{"t":[1798763308587,0],"d":"google-kx7xc3wh","op":"history.seen","text":"¿Qué tal?","kind":"phrase","lang":"en","meaning":"How are you?","c":3}
+{"t":[1798763309587,0],"d":"google-kx7xc3wh","op":"history.seen","text":"🇩🇪","kind":"word","lang":"en","meaning":"flag of Germany","c":2}
+{"t":[1798763309607,0],"d":"google-kx7xc3wh","op":"history.seen","text":"السلام عليكم","kind":"phrase","lang":"en","meaning":"Peace be upon you","c":1}
+{"t":[1798763311600,0],"d":"google-kx7xc3wh","op":"history.del","text":"pingüino"}
+{"t":[1798763312600,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Mädchen","kind":"word","lang":"en","meaning":"girl"}
+{"t":[1798763314800,0],"d":"google-kx7xc3wh","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1798763315900,0],"d":"google-kx7xc3wh","op":"history.del","text":"תודה רבה"}
+{"t":[1798763318000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Mädchen","kind":"word","lang":"en","meaning":"girl","c":2}
+{"t":[1798763318200,0],"d":"google-kx7xc3wh","op":"history.del","text":"Ich mache die Tür zu!"}
+{"t":[1798763320200,0],"d":"google-kx7xc3wh","op":"saved.del","text":"¿Qué tal?"}
+{"t":[1798763320300,0],"d":"google-kx7xc3wh","op":"history.seen","text":"𠮷野家","kind":"word","lang":"en","meaning":"Yoshinoya","c":1}
+{"t":[1798763320300,1],"d":"google-kx7xc3wh","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat, ещё","c":3}
+{"t":[1798763322500,0],"d":"google-kx7xc3wh","op":"ai.put","text":"źdźbło","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"blade of grass"}
+{"t":[1798763323787,0],"d":"google-kx7xc3wh","op":"history.del","text":"👍🏽"}
+{"t":[1798763325000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"дом","kind":"word","lang":"en","meaning":"house","c":1}
+{"t":[1798763326387,0],"d":"google-kx7xc3wh","op":"saved.put","text":"aufmachen","kind":"word","lang":"en","meaning":"to open"}
+{"t":[1798763327500,0],"d":"google-kx7xc3wh","op":"history.del","text":"ёжик"}
+{"t":[1798763330800,0],"d":"google-kx7xc3wh","op":"history.del","text":"Käse"}
+{"t":[1798763330900,0],"d":"google-kx7xc3wh","op":"ai.put","text":"🇩🇪","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"flag of Germany, ещё"}
+{"t":[1798763331007,0],"d":"google-kx7xc3wh","op":"saved.del","text":"niño"}
+{"t":[1798763331100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot","c":2}
+{"t":[1798763331200,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses, ещё"}
+{"t":[1798763332187,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Добрый вечер!","kind":"phrase","lang":"en","meaning":"Good evening!"}
+{"t":[1798763337300,0],"d":"google-kx7xc3wh","op":"history.seen","text":"كتاب","kind":"word","lang":"en","meaning":"book, ещё","c":1}
+{"t":[1798763338400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ґанок","kind":"word","lang":"en","meaning":"porch","c":2}
+{"t":[1798763338400,1],"d":"google-kx7xc3wh","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":2}
+{"t":[1798763338400,2],"d":"google-kx7xc3wh","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house","c":2}
+{"t":[1798763340600,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more","c":1}
+{"t":[1798763341600,0],"d":"google-kx7xc3wh","op":"history.del","text":"élève"}
+{"t":[1798763341707,0],"d":"google-kx7xc3wh","op":"saved.del","text":"дом"}
+{"t":[1798763342707,0],"d":"google-kx7xc3wh","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed)","c":1}
+{"t":[1798763343687,0],"d":"google-kx7xc3wh","op":"history.seen","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul","c":1}
+{"t":[1798763344700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?","c":2}
+{"t":[1798763346707,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Häuser","lang":"English","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"houses, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1798763347900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"en","meaning":"sigmas with marks (2)","c":1}
+{"t":[1798763347900,1],"d":"google-kx7xc3wh","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"en","meaning":"house 🏠 (2)","c":1}
+{"t":[1798763347900,2],"d":"google-kx7xc3wh","op":"ai.put","text":"Добрий вечір","lang":"English","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"Good evening\"\t\\ 1. Bedeutung"}
+{"t":[1798763348900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?","c":3}
+{"t":[1798763351987,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Haus","kind":"word","lang":"en","meaning":"das Haus (Hauses, pl. Häuser) — house, home","c":1}
+{"t":[1798763352287,0],"d":"google-kx7xc3wh","op":"history.seen","text":"café","kind":"word","lang":"en","meaning":"coffee (2)","c":2}
+{"t":[1798763352400,0],"d":"google-kx7xc3wh","op":"ai.put","text":"pingüino","lang":"English","section":"analysis","ver":2071311475,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"penguin\"\t\\ 1. Bedeutung"}
+{"t":[1798763353400,0],"d":"google-kx7xc3wh","op":"history.seen","text":"GROẞ","kind":"word","lang":"en","meaning":"big","c":2}
+{"t":[1798763356500,0],"d":"google-kx7xc3wh","op":"saved.put","text":"café","kind":"word","lang":"en","meaning":"coffee (2)"}
+{"t":[1798763356587,0],"d":"google-kx7xc3wh","op":"saved.del","text":"niño"}
+{"t":[1798763357707,0],"d":"google-kx7xc3wh","op":"history.seen","text":"كتاب","kind":"word","lang":"en","meaning":"book, ещё","c":2}
+{"t":[1798763357800,0],"d":"google-kx7xc3wh","op":"saved.del","text":"👨‍👩‍👧"}
+{"t":[1798763357807,0],"d":"google-kx7xc3wh","op":"saved.del","text":"👍🏽"}
+{"t":[1798763357900,0],"d":"google-kx7xc3wh","op":"history.seen","text":"їжак","kind":"word","lang":"en","meaning":"hedgehog (2)","c":1}
+{"t":[1798763359000,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram (2)","c":2}
+{"t":[1798763359100,0],"d":"google-kx7xc3wh","op":"history.seen","text":"שלום","kind":"word","lang":"en","meaning":"peace, hello","c":1}
+{"t":[1798763359100,1],"d":"google-kx7xc3wh","op":"history.seen","text":"Σ","kind":"word","lang":"en","meaning":"sigma","c":2}
+{"t":[1798763359107,0],"d":"google-kx7xc3wh","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed)","c":2}
+{"t":[1798763359107,1],"d":"google-kx7xc3wh","op":"saved.put","text":"𠮷野家","kind":"word","lang":"en","meaning":"Yoshinoya (2)"}
+{"t":[1798763360407,0],"d":"google-kx7xc3wh","op":"saved.put","text":"garçon","kind":"word","lang":"en","meaning":"boy, ещё"}
+{"t":[1798763361387,0],"d":"google-kx7xc3wh","op":"history.seen","text":"カタカナ","kind":"word","lang":"en","meaning":"katakana","c":1}
+{"t":[1798763363500,0],"d":"google-kx7xc3wh","op":"saved.put","text":"οδός","kind":"word","lang":"en","meaning":"street (2)"}
+{"t":[1798763364587,0],"d":"google-kx7xc3wh","op":"saved.put","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today"}
+{"t":[1798763365607,0],"d":"google-kx7xc3wh","op":"ai.put","text":"città","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"city\"}"}
+{"t":[1798763366700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"maçã","kind":"word","lang":"en","meaning":"apple, ещё","c":1}
+{"t":[1798763367700,0],"d":"google-kx7xc3wh","op":"ai.put","text":"« Ça va ? »","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"“How are you?”, ещё"}
+{"t":[1798763369907,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ΟΔΟΣ","lang":"English","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"street\"\t\\ 1. Bedeutung"}
+{"t":[1798763370887,0],"d":"google-kx7xc3wh","op":"history.seen","text":"élève","kind":"word","lang":"en","meaning":"pupil, ещё","base":"élever","c":1}
+{"t":[1798763370987,0],"d":"google-kx7xc3wh","op":"saved.put","text":"كتاب","kind":"word","lang":"en","meaning":"book"}
+{"t":[1798763371187,0],"d":"google-kx7xc3wh","op":"saved.put","text":"ґанок","kind":"word","lang":"en","meaning":"porch, ещё"}
+{"t":[1798763371300,0],"d":"google-kx7xc3wh","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"wisdom\"\t\\ 1. Bedeutung"}
+{"t":[1798763372600,0],"d":"google-kx7xc3wh","op":"ai.put","text":"日本語","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Japanese\"]}"}
+{"t":[1798763374700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":2}
+{"t":[1798763376700,0],"d":"google-kx7xc3wh","op":"history.del","text":"¿Qué tal?"}
+{"t":[1798763377687,0],"d":"google-kx7xc3wh","op":"history.seen","text":"їжак","kind":"word","lang":"en","meaning":"hedgehog","c":2}
+{"t":[1798763378700,0],"d":"google-kx7xc3wh","op":"history.seen","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?” (2)","c":2}
+{"t":[1798763380800,0],"d":"google-kx7xc3wh","op":"ai.put","text":"pingüino","lang":"English","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"penguin\"\t\\ 1. Bedeutung"}
+{"t":[1798763382907,0],"d":"google-kx7xc3wh","op":"saved.del","text":"Wie geht's?"}
+{"t":[1798763383907,0],"d":"google-kx7xc3wh","op":"history.seen","text":"مرحبا","kind":"word","lang":"ru","meaning":"привет","c":3}
+{"t":[1798763384907,0],"d":"google-kx7xc3wh","op":"ai.put","text":"niño","lang":"Russian","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"ребёнок (2)\"\t\\ 1. Bedeutung"}
+{"t":[1798763386900,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?"}
+{"t":[1798763387087,0],"d":"google-kx7xc3wh","op":"saved.put","text":"Com'è bello!","kind":"phrase","lang":"en","meaning":"How beautiful! (2)"}
+{"t":[1798763387307,0],"d":"google-kx7xc3wh","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"en","meaning":"Once more, ещё","c":2}
+{"t":[1798763387307,1],"d":"google-kx7xc3wh","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone) (2)","c":1}
+{"t":[1798763388587,0],"d":"google-kx7xc3wh","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)","c":2}
+{"t":[1798763388700,0],"d":"google-kx7xc3wh","op":"ai.put","text":"Obrigado!","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"Thank you!\"}"}
+{"t":[1798763388800,0],"d":"google-kx7xc3wh","op":"saved.del","text":"niño"}
+{"t":[1798763388887,0],"d":"google-kx7xc3wh","op":"ai.put","text":"STRASSE","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"street, ещё"}
+{"t":[1798763389007,0],"d":"google-kx7xc3wh","op":"ai.put","text":"사랑해요","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"I love you\"]}"}
+{"t":[1798763389007,1],"d":"google-kx7xc3wh","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"en","meaning":"sigmas with marks","c":2}

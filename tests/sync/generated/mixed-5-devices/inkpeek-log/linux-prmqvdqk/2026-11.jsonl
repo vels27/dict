@@ -1,0 +1,83 @@
+{"t":[1793548395007,0],"d":"linux-prmqvdqk","op":"history.del","text":"ΟΔΟΣ"}
+{"op": "history.seen", "d": "linux-prmqvdqk", "text": "漢字", "kind": "word", "lang": "en", "meaning": "kanji (2)", "c": 3, "t": [1793580795000, 0]}
+{"t":[1793620397007,0],"d":"linux-prmqvdqk","op":"history.del","text":"Häuser"}
+{"t":[1793620397007,1],"d":"linux-prmqvdqk","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!","c":1}
+{"t":[1793652860000,0],"d":"linux-prmqvdqk","op":"saved.del","text":"東京"}
+{"t":[1793685260000,0],"d":"linux-prmqvdqk","op":"saved.del","text":"İSTANBUL"}
+{"t":[1793688864000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Gdańsk","kind":"word","lang":"en","meaning":"Gdansk (2)","c":2}
+{"t":[1793688865000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Fuß","kind":"word","lang":"en","meaning":"foot, ещё"}
+{"t":[1793840127000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening (2)"}
+{"t":[1793843789987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":1}
+{"t":[1793847390000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"nul\u0000inside","lang":"English","section":"offline-de","ver":3,"model":"bergamot","answer":"grin"}
+{"t":[1793847390000,1],"d":"linux-prmqvdqk","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (пробел справа), ещё","c":1}
+{"t":[1793883390000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"你好","lang":"English","section":"analysis","ver":2071311475,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"hello, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793919452987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"👨‍👩‍👧","kind":"word","lang":"en","meaning":"family (2)"}
+{"t":[1793923053987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer (2)","c":1}
+{"t":[1793923116007,0],"d":"linux-prmqvdqk","op":"history.del","text":"كتاب"}
+{"t":[1793962716000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"İstanbul","kind":"word","lang":"ru","meaning":"Стамбул, ещё","c":2}
+{"t":[1793966316000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!","c":2}
+{"t":[1794067116000,0],"d":"linux-prmqvdqk","op":"saved.put","text":"ΣΟΦΙΑ","kind":"word","lang":"en","meaning":"wisdom, ещё"}
+{"t":[1794070716000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","kind":"phrase","lang":"ru","meaning":"очень длинный отрывок, ещё","c":1}
+{"t":[1794085297987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?","c":1}
+{"t":[1794117697987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"οδός","kind":"word","lang":"en","meaning":"street","c":2}
+{"t":[1794125020000,0],"d":"linux-prmqvdqk","op":"saved.del","text":"Fuß"}
+{"t":[1794161079987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"Ich mache die Tür zu!","lang":"English","section":"analysis","ver":3,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Thank you very much\"\t\\ 1. Bedeutung"}
+{"t":[1794161080987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana (2)","c":1}
+{"t":[1794193543000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"Σ","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"sigma\"]}"}
+{"t":[1794269263007,0],"d":"linux-prmqvdqk","op":"ai.put","text":"Gdańsk","lang":"English","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Gdansk, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1794334124007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"cœur","kind":"word","lang":"ru","meaning":"сердце","c":1}
+{"t":[1794334124007,1],"d":"linux-prmqvdqk","op":"saved.put","text":"Zeile eins\nZeile zwei","kind":"phrase","lang":"ru","meaning":"строка один\nстрока два, ещё"}
+{"t":[1794402645007,0],"d":"linux-prmqvdqk","op":"saved.del","text":"Haus "}
+{"t":[1794467446007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"カタカナ","kind":"word","lang":"en","meaning":"katakana","c":4}
+{"t":[1794535847007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ёжик","kind":"word","lang":"en","meaning":"hedgehog, ещё","c":1}
+{"t":[1794571848987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"\tHaus\n","kind":"word","lang":"ru","meaning":"дом (табуляция, перевод строки) (2)","c":1}
+{"t":[1794571909007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"café","kind":"word","lang":"en","meaning":"coffee (2)","c":3}
+{"t":[1794582829000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"coração","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"heart\"}"}
+{"t":[1794586430000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"שָׁלוֹם","lang":"English","section":"analysis","ver":3,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"peace (pointed), ещё\"\t\\ 1. Bedeutung"}
+{"t":[1794586552000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"\u00d6l","kind":"word","lang":"en","meaning":"oil","c":1}
+{"t":[1794651473000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"съесть","kind":"word","lang":"en","meaning":"to eat up","base":"есть","c":1}
+{"t":[1794651475000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"corazón","kind":"word","lang":"en","meaning":"heart","c":1}
+{"t":[1794658859007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"東京","kind":"word","lang":"en","meaning":"Tokyo (2)"}
+{"t":[1794659100007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"coração","kind":"word","lang":"en","meaning":"heart","c":1}
+{"t":[1794738667000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Haus","kind":"word","lang":"en","meaning":"das Haus (Hauses, pl. Häuser) — house, home","c":2}
+{"t":[1794807066987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ılık","kind":"word","lang":"en","meaning":"lukewarm","c":1}
+{"t":[1794807068007,0],"d":"linux-prmqvdqk","op":"history.del","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. "}
+{"t":[1794807130007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello"}
+{"t":[1794882973000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ǆemal","kind":"word","lang":"en","meaning":"Djemal, ещё","c":2}
+{"t":[1794918973007,0],"d":"linux-prmqvdqk","op":"history.del","text":"\u0001steuer\u001f"}
+{"t":[1794919033000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!","c":1}
+{"t":[1794951434000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Ha­us","kind":"word","lang":"ru","meaning":"дом (мягкий перенос), ещё","c":1}
+{"t":[1794951494007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street","c":2}
+{"t":[1794951494007,1],"d":"linux-prmqvdqk","op":"ai.put","text":"não","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"no\",\"ещё\"]}"}
+{"t":[1794951494007,2],"d":"linux-prmqvdqk","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul","c":2}
+{"t":[1795113676987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul","c":3,"book":"Effi Briest","tags":["nature","ö"]}
+{"t":[1795146137007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger"}
+{"t":[1795210938007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Haus","kind":"word","lang":"en","meaning":"das Haus (Hauses, pl. Häuser) — house, home (2)","c":3}
+{"t":[1795214538000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana, ещё","c":2}
+{"t":[1795247059000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"« Ça va ? »","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"“How are you?”\"]}"}
+{"t":[1795247059000,1],"d":"linux-prmqvdqk","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!, ещё","c":3}
+{"t":[1795286719987,0],"d":"linux-prmqvdqk","op":"saved.put","text":"coração","kind":"word","lang":"en","meaning":"heart, ещё"}
+{"t":[1795322781007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":4}
+{"t":[1795326501007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses"}
+{"t":[1795330101007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Hauß","kind":"word","lang":"ru","meaning":"ß","c":1}
+{"t":[1795398503000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Mädchen","kind":"word","lang":"en","meaning":"girl","c":1}
+{"t":[1795402163000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul (2)","c":4}
+{"t":[1795434683007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer","c":2}
+{"t":[1795506683987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"дом","kind":"word","lang":"en","meaning":"house","c":1}
+{"t":[1795539084007,0],"d":"linux-prmqvdqk","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"analysis","ver":2071311475,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"street and house, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1795603948007,0],"d":"linux-prmqvdqk","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"street and house\"]}"}
+{"t":[1795603952987,0],"d":"linux-prmqvdqk","op":"ai.put","text":"maçã","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"translation\":\"apple\"}"}
+{"t":[1795640134000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"​Haus","kind":"word","lang":"ru","meaning":"дом (пробел нулевой ширины)","c":2}
+{"t":[1795640194000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"não","kind":"word","lang":"en","meaning":"no (2)","c":1}
+{"t":[1795705053987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana","c":3}
+{"t":[1795708654007,0],"d":"linux-prmqvdqk","op":"history.del","text":"Grüß Gott"}
+{"t":[1795741114007,0],"d":"linux-prmqvdqk","op":"saved.put","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello, ещё"}
+{"t":[1795773514007,0],"d":"linux-prmqvdqk","op":"ai.put","text":"\u0001steuer\u001f","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"управляющие символы\"]}"}
+{"t":[1795777234007,0],"d":"linux-prmqvdqk","op":"history.del","text":"Mädchen"}
+{"t":[1795780894000,0],"d":"linux-prmqvdqk","op":"history.seen","text":" Haus","kind":"word","lang":"ru","meaning":"дом (пробел слева) (2)","c":1}
+{"t":[1795784496007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot (2)","c":1}
+{"t":[1795852955987,0],"d":"linux-prmqvdqk","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat","c":1}
+{"t":[1795921478000,0],"d":"linux-prmqvdqk","op":"ai.put","text":"한국어","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Korean\"]}"}
+{"t":[1795921538007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"\u0001steuer\u001f","kind":"word","lang":"ru","meaning":"управляющие символы","c":1}
+{"t":[1795925379000,0],"d":"linux-prmqvdqk","op":"history.seen","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет","c":1}
+{"t":[1795957779007,0],"d":"linux-prmqvdqk","op":"history.seen","text":"C:\\Pfad\\Datei","kind":"phrase","lang":"ru","meaning":"путь \\ с обратной косой, ещё","c":3}

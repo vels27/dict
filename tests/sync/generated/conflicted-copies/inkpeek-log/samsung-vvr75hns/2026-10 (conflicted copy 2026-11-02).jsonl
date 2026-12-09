@@ -1,0 +1,110 @@
+{"t":[1792886523250,0],"d":"samsung-vvr75hns","op":"saved.put","text":"Öl","kind":"word","lang":"en","meaning":"oil, ещё"}
+{"t":[1792886643250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"ru","meaning":"Как дела? (2)","c":1}
+{"t":[1792886644250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"perché","kind":"word","lang":"ru","meaning":"почему","c":1}
+{"t":[1792886712237,0],"d":"samsung-vvr75hns","op":"saved.put","text":"pingüino","kind":"word","lang":"en","meaning":"penguin"}
+{"t":[1792886776750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"garçon","kind":"word","lang":"ru","meaning":"мальчик","c":1}
+{"t":[1792886840757,0],"d":"samsung-vvr75hns","op":"ai.put","text":"Grüß Gott","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Thank you very much\"}"}
+{"t":[1792886854007,0],"d":"samsung-vvr75hns","op":"history.del","text":"pingüino"}
+{"t":[1792886854737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"não","kind":"word","lang":"ru","meaning":"нет, ещё","c":1}
+{"t":[1792886858737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend!","c":1}
+{"t":[1792886859750,0],"d":"samsung-vvr75hns","op":"history.del","text":"Wie geht's?"}
+{"t":[1792886864250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"ΣΟΦΙΑ","kind":"word","lang":"en","meaning":"wisdom","c":1}
+{"t":[1792887109987,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Mädchen","kind":"word","lang":"ru","meaning":"девочка","c":1}
+{"t":[1792887239750,0],"d":"samsung-vvr75hns","op":"ai.put","text":"كتاب","lang":"Russian","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"книга\"]}"}
+{"t":[1792887301007,0],"d":"samsung-vvr75hns","op":"saved.del","text":"𠮷野家"}
+{"t":[1792887302000,0],"d":"samsung-vvr75hns","op":"saved.put","text":"Käse","kind":"word","lang":"ru","meaning":"der Käse — сыр"}
+{"t":[1792887306000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin (2)","c":2}
+{"t":[1792887315237,0],"d":"samsung-vvr75hns","op":"saved.del","text":"Öl"}
+{"t":[1792887315237,1],"d":"samsung-vvr75hns","op":"history.del","text":"שָׁלוֹם"}
+{"t":[1792887375257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"مرحبا","kind":"word","lang":"ru","meaning":"привет","c":1}
+{"t":[1792887383250,0],"d":"samsung-vvr75hns","op":"saved.del","text":"città"}
+{"t":[1792887387487,0],"d":"samsung-vvr75hns","op":"history.del","text":"Ich mache die Tür zu!"}
+{"t":[1792887391500,0],"d":"samsung-vvr75hns","op":"history.seen","text":"cœur","kind":"word","lang":"ru","meaning":"сердце","c":1}
+{"t":[1792887391750,0],"d":"samsung-vvr75hns","op":"saved.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house"}
+{"t":[1792887511750,0],"d":"samsung-vvr75hns","op":"saved.put","text":"coração","kind":"word","lang":"ru","meaning":"сердце, ещё"}
+{"t":[1792887589257,0],"d":"samsung-vvr75hns","op":"saved.put","text":"東京","kind":"word","lang":"en","meaning":"Tokyo (2)"}
+{"t":[1792887715007,0],"d":"samsung-vvr75hns","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today (2)","c":1}
+{"t":[1792887849007,0],"d":"samsung-vvr75hns","op":"history.seen","text":"l’été","kind":"word","lang":"en","meaning":"the summer","c":1}
+{"t":[1792888031507,0],"d":"samsung-vvr75hns","op":"saved.put","text":"café","kind":"word","lang":"ru","meaning":"кофе"}
+{"t":[1792888169237,0],"d":"samsung-vvr75hns","op":"history.seen","text":"aufmachen","kind":"word","lang":"en","meaning":"to open","base":"machen","c":1}
+{"t":[1792888549507,0],"d":"samsung-vvr75hns","op":"history.seen","text":"źdźbło","kind":"word","lang":"ru","meaning":"стебель","c":1}
+{"t":[1792888671750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening","c":1}
+{"t":[1792888671757,0],"d":"samsung-vvr75hns","op":"ai.put","text":"corazón","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"coffee (2)\"]}"}
+{"t":[1792888671757,1],"d":"samsung-vvr75hns","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?”"}
+{"t":[1792888683007,0],"d":"samsung-vvr75hns","op":"history.seen","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет","c":1}
+{"t":[1792888813250,0],"d":"samsung-vvr75hns","op":"saved.put","text":"Käse","kind":"word","lang":"ru","meaning":"der Käse — сыр, ещё"}
+{"t":[1792888816257,0],"d":"samsung-vvr75hns","op":"history.del","text":"pingüino"}
+{"t":[1792888829987,0],"d":"samsung-vvr75hns","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house, ещё","c":3}
+{"t":[1792888890250,0],"d":"samsung-vvr75hns","op":"saved.put","text":"사랑해요","kind":"phrase","lang":"en","meaning":"I love you"}
+{"t":[1792888892757,0],"d":"samsung-vvr75hns","op":"saved.put","text":"größer","kind":"word","lang":"ru","meaning":"больше"}
+{"t":[1792888966257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"ru","meaning":"Привет, друг!","c":2}
+{"t":[1792889042237,0],"d":"samsung-vvr75hns","op":"ai.put","text":"pingüino","lang":"English","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"penguin\"}"}
+{"t":[1792889043237,0],"d":"samsung-vvr75hns","op":"ai.put","text":"東京","lang":"Russian","section":"context","ver":3,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Токио (2)\"\t\\ 1. Bedeutung"}
+{"t":[1792889051507,0],"d":"samsung-vvr75hns","op":"ai.put","text":"كتاب","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"книга\"]}"}
+{"t":[1792889246737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"ru","meaning":"сегодня, ещё","c":2}
+{"t":[1792889251000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"ru","meaning":"сегодня, ещё","c":3}
+{"t":[1792889572750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello (2)","c":2}
+{"t":[1792889575237,0],"d":"samsung-vvr75hns","op":"saved.put","text":"ΑΣ̈Σ́","kind":"word","lang":"en","meaning":"sigmas with marks, ещё"}
+{"t":[1792889648987,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"ru","meaning":"Добрый вечер","c":1}
+{"t":[1792889650000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":2}
+{"t":[1792889650987,0],"d":"samsung-vvr75hns","op":"ai.put","text":"Käse","lang":"Russian","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"der Käse — сыр (2)\"\t\\ 1. Bedeutung"}
+{"t":[1792889711000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"كتاب","kind":"word","lang":"en","meaning":"book","c":1}
+{"t":[1792889719000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"ru","meaning":"Спасибо!, ещё","c":1}
+{"t":[1792889720000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1792889728487,0],"d":"samsung-vvr75hns","op":"ai.put","text":"pingüino","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"penguin\"}"}
+{"t":[1792889863250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"שלום","kind":"word","lang":"en","meaning":"peace, hello","c":2}
+{"t":[1792889863757,0],"d":"samsung-vvr75hns","op":"history.seen","text":"사랑해요","kind":"phrase","lang":"en","meaning":"I love you","c":1}
+{"t":[1792889932500,0],"d":"samsung-vvr75hns","op":"saved.put","text":"Öl","kind":"word","lang":"ru","meaning":"масло (2)"}
+{"t":[1792890418000,0],"d":"samsung-vvr75hns","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"en","meaning":"“How are you?”"}
+{"t":[1792890428007,0],"d":"samsung-vvr75hns","op":"history.seen","text":"日本語","kind":"word","lang":"en","meaning":"Japanese","c":1}
+{"t":[1792890429250,0],"d":"samsung-vvr75hns","op":"ai.put","text":"l’été","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"translation\":\"the summer\"}"}
+{"t":[1792890429250,1],"d":"samsung-vvr75hns","op":"history.seen","text":"Öl","kind":"word","lang":"en","meaning":"oil","c":1}
+{"t":[1792890550257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"ru","meaning":"Привет, друг!","c":3}
+{"t":[1792890558487,0],"d":"samsung-vvr75hns","op":"history.seen","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок (2)","c":1}
+{"t":[1792890678500,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Übung","kind":"word","lang":"ru","meaning":"упражнение","c":1}
+{"t":[1792890738507,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Käse","kind":"word","lang":"en","meaning":"cheese","c":2}
+{"t":[1792890741500,0],"d":"samsung-vvr75hns","op":"ai.put","text":"não","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"no\"]}"}
+{"t":[1792890749500,0],"d":"samsung-vvr75hns","op":"ai.put","text":"שלום","lang":"Russian","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"мир, привет\"\t\\ 1. Bedeutung"}
+{"t":[1792890929500,0],"d":"samsung-vvr75hns","op":"history.del","text":"élève"}
+{"t":[1792891055507,1],"d":"samsung-vvr75hns","op":"ai.put","text":"ひらがな","lang":"Russian","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"улица\"}"}
+{"t":[1792891124750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat (2)","c":2}
+{"t":[1792891128737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы","c":1}
+{"t":[1792891134737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет (2)","c":1}
+{"t":[1792891265257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Com'è bello!","kind":"phrase","lang":"en","meaning":"How beautiful!","c":2}
+{"t":[1792891268737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot","c":1}
+{"t":[1792891268757,0],"d":"samsung-vvr75hns","op":"ai.put","text":"Добрый вечер!","lang":"German","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"Guten Abend!\"}"}
+{"t":[1792891448757,0],"d":"samsung-vvr75hns","op":"history.seen","text":"più","kind":"word","lang":"ru","meaning":"больше","c":1}
+{"t":[1792891586250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"garçon","kind":"word","lang":"ru","meaning":"мальчик","c":2}
+{"t":[1792891587500,0],"d":"samsung-vvr75hns","op":"saved.del","text":"🇩🇪"}
+{"t":[1792891666250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"pingüino","kind":"word","lang":"ru","meaning":"пингвин (2)","c":1}
+{"t":[1792891666500,0],"d":"samsung-vvr75hns","op":"ai.put","text":"ΑΣ̈Σ́","lang":"Russian","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"сигмы с метками\"]}"}
+{"t":[1792891726750,0],"d":"samsung-vvr75hns","op":"saved.put","text":"garçon","kind":"word","lang":"ru","meaning":"мальчик"}
+{"t":[1792891730750,0],"d":"samsung-vvr75hns","op":"ai.put","text":"ΣΟΦΙΑ","lang":"Russian","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"мудрость\"\t\\ 1. Bedeutung"}
+{"t":[1792891800000,1],"d":"samsung-vvr75hns","op":"history.seen","text":"😀","kind":"word","lang":"ru","meaning":"улыбка, ещё","c":1}
+{"t":[1792891985487,0],"d":"samsung-vvr75hns","op":"ai.put","text":"תודה רבה","lang":"English","section":"analysis","ver":2071311475,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Thank you very much (2)\"\t\\ 1. Bedeutung"}
+{"t":[1792891990507,0],"d":"samsung-vvr75hns","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"ru","meaning":"сегодня","c":4}
+{"t":[1792892189250,0],"d":"samsung-vvr75hns","op":"ai.put","text":"ひらがな","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"street, ещё"}
+{"t":[1792892261257,0],"d":"samsung-vvr75hns","op":"ai.put","text":"كتاب","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"translation\":\"book, ещё\"}"}
+{"t":[1792892455750,0],"d":"samsung-vvr75hns","op":"ai.put","text":"😀","lang":"English","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"grin\"\t\\ 1. Bedeutung"}
+{"t":[1792892521750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram","c":1}
+{"t":[1792892522000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"cœur","kind":"word","lang":"ru","meaning":"сердце (2)","c":1}
+{"t":[1792892527757,0],"d":"samsung-vvr75hns","op":"history.seen","text":"perché","kind":"word","lang":"ru","meaning":"почему","c":2}
+{"t":[1792892908250,0],"d":"samsung-vvr75hns","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello, ещё","c":2}
+{"t":[1792892910257,0],"d":"samsung-vvr75hns","op":"ai.put","text":"Übung","lang":"Russian","section":"offline-de","ver":3,"model":"bergamot","answer":"упражнение"}
+{"t":[1792893042237,0],"d":"samsung-vvr75hns","op":"history.del","text":"Zażółć gęślą jaźń"}
+{"t":[1792893046500,0],"d":"samsung-vvr75hns","op":"ai.put","text":"😀","lang":"Russian","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"улыбка\"\t\\ 1. Bedeutung"}
+{"t":[1792893046757,0],"d":"samsung-vvr75hns","op":"history.del","text":"Ich mache die Tür zu!"}
+{"t":[1792893058757,1],"d":"samsung-vvr75hns","op":"ai.put","text":"aujourd'hui","lang":"English","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"today\"\t\\ 1. Bedeutung"}
+{"t":[1792893125000,0],"d":"samsung-vvr75hns","op":"history.seen","text":"Haus","kind":"word","lang":"en","meaning":"das Haus (Hauses, pl. Häuser) — house, home","c":1}
+{"t":[1792893190007,1],"d":"samsung-vvr75hns","op":"saved.put","text":"Öl","kind":"word","lang":"en","meaning":"oil, ещё"}
+{"t":[1792893261250,0],"d":"samsung-vvr75hns","op":"saved.put","text":"corazón","kind":"word","lang":"en","meaning":"heart (2)"}
+{"t":[1792893262257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"ru","meaning":"Стамбул","c":1}
+{"t":[1792893268237,0],"d":"samsung-vvr75hns","op":"saved.put","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone), ещё"}
+{"t":[1792893332487,0],"d":"samsung-vvr75hns","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"ru","meaning":"улица, ещё","c":2}
+{"t":[1792893394737,0],"d":"samsung-vvr75hns","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin, ещё","c":2}
+{"t":[1792893395750,0],"d":"samsung-vvr75hns","op":"saved.put","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"ru","meaning":"панграмма, ещё"}
+{"t":[1792893395750,1],"d":"samsung-vvr75hns","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul","c":2}
+{"t":[1792893708257,0],"d":"samsung-vvr75hns","op":"history.seen","text":"maçã","kind":"word","lang":"en","meaning":"apple (2)","c":2}
+{"t":[1792893784750,0],"d":"samsung-vvr75hns","op":"history.seen","text":"שלום","kind":"word","lang":"en","meaning":"peace, hello, ещё","c":2}
+{"t":[1792893785987,0],"d":"samsung-vvr75hns","op":"history.seen","text":"مرحبا","kind":"word","lang":"en","meaning":"hello, ещё","c":3}
+{"t":[1792888038000,0],"d":"samsung-vvr75hns","op":"history.del","text":"Straße"}

@@ -1,0 +1,351 @@
+{"t":[1793491263987,0],"d":"google-5twyhoye","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you. (2)","c":1}
+{"t":[1793491323987,0],"d":"google-5twyhoye","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?, ещё","c":1}
+{"t":[1793491384237,0],"d":"google-5twyhoye","op":"ai.put","text":"我爱你。","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"I love you. (2)\"}"}
+{"t":[1793491384487,0],"d":"google-5twyhoye","op":"history.seen","text":"Ǆemal","kind":"word","lang":"en","meaning":"Djemal","c":1}
+{"t":[1793491506750,0],"d":"google-5twyhoye","op":"saved.del","text":"Wie geht's?"}
+{"t":[1793491511000,0],"d":"google-5twyhoye","op":"saved.put","text":"Öl","kind":"word","lang":"ru","meaning":"масло"}
+{"t":[1793491582237,0],"d":"google-5twyhoye","op":"saved.put","text":"l’été","kind":"word","lang":"en","meaning":"the summer"}
+{"t":[1793491583237,0],"d":"google-5twyhoye","op":"ai.put","text":"​Haus","lang":"English","section":"analysis","ver":2071311475,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"sigmas with marks\"\t\\ 1. Bedeutung"}
+{"t":[1793491704250,0],"d":"google-5twyhoye","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul"}
+{"t":[1793491708237,0],"d":"google-5twyhoye","op":"ai.put","text":"İstanbul","lang":"English","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"Istanbul, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793491708257,0],"d":"google-5twyhoye","op":"ai.put","text":"我爱你。","lang":"Russian","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Я тебя люблю. (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793491785250,0],"d":"google-5twyhoye","op":"history.seen","text":"ひらがな","kind":"word","lang":"en","meaning":"hiragana, ещё","c":1}
+{"t":[1793491845500,0],"d":"google-5twyhoye","op":"saved.put","text":"Ǆemal","kind":"word","lang":"en","meaning":"Djemal"}
+{"t":[1793491847487,0],"d":"google-5twyhoye","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed)","c":1}
+{"t":[1793491915757,0],"d":"google-5twyhoye","op":"history.seen","text":"😀","kind":"word","lang":"ru","meaning":"улыбка (2)","c":1}
+{"t":[1793492040500,0],"d":"google-5twyhoye","op":"saved.del","text":"їжак"}
+{"t":[1793492041500,0],"d":"google-5twyhoye","op":"history.seen","text":"كتاب","kind":"word","lang":"en","meaning":"book, ещё","c":1}
+{"t":[1793492107250,0],"d":"google-5twyhoye","op":"history.del","text":"café"}
+{"t":[1793492167250,0],"d":"google-5twyhoye","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram","c":1}
+{"t":[1793492167250,1],"d":"google-5twyhoye","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?","c":1}
+{"t":[1793492227257,0],"d":"google-5twyhoye","op":"history.seen","text":"Fuß","kind":"word","lang":"ru","meaning":"нога, ступня","c":1}
+{"t":[1793492228500,0],"d":"google-5twyhoye","op":"saved.put","text":"coração","kind":"word","lang":"ru","meaning":"сердце, ещё"}
+{"t":[1793492228500,1],"d":"google-5twyhoye","op":"saved.put","text":"pingüino","kind":"word","lang":"ru","meaning":"пингвин"}
+{"t":[1793492412750,0],"d":"google-5twyhoye","op":"history.seen","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет, ещё","c":1}
+{"t":[1793492532750,0],"d":"google-5twyhoye","op":"saved.put","text":"coração","kind":"word","lang":"ru","meaning":"сердце"}
+{"t":[1793492536737,0],"d":"google-5twyhoye","op":"saved.del","text":"съесть"}
+{"t":[1793492597757,0],"d":"google-5twyhoye","op":"saved.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"ru","meaning":"улица и дом"}
+{"t":[1793492601737,0],"d":"google-5twyhoye","op":"history.seen","text":"كتاب","kind":"word","lang":"ru","meaning":"книга","c":2}
+{"t":[1793492606000,0],"d":"google-5twyhoye","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"de","meaning":"Noch einmal (2)","c":1}
+{"t":[1793492671257,0],"d":"google-5twyhoye","op":"history.seen","text":"Straße","kind":"word","lang":"ru","meaning":"die Straße (pl. Straßen) — улица","c":1}
+{"t":[1793492675250,0],"d":"google-5twyhoye","op":"ai.put","text":"👨‍👩‍👧","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Он сказал: \\\"Иди!\\\"\"]}"}
+{"t":[1793492676237,0],"d":"google-5twyhoye","op":"saved.put","text":"𠮷野家","kind":"word","lang":"ru","meaning":"Ёсиноя"}
+{"t":[1793492677250,0],"d":"google-5twyhoye","op":"ai.put","text":"שָׁלוֹם","lang":"Russian","section":"offline-de","ver":0,"model":"bergamot","answer":"мир (с огласовками)"}
+{"t":[1793492680500,0],"d":"google-5twyhoye","op":"saved.put","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening (2)"}
+{"t":[1793492687007,0],"d":"google-5twyhoye","op":"history.seen","text":"« Ça va ? »","kind":"phrase","lang":"ru","meaning":"«Как дела?», ещё","c":1}
+{"t":[1793492695007,0],"d":"google-5twyhoye","op":"history.seen","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово","c":1}
+{"t":[1793492756250,0],"d":"google-5twyhoye","op":"history.seen","text":"perché","kind":"word","lang":"ru","meaning":"почему","c":1}
+{"t":[1793492756500,0],"d":"google-5twyhoye","op":"history.seen","text":"👨‍👩‍👧","kind":"word","lang":"ru","meaning":"семья","c":1}
+{"t":[1793492757500,0],"d":"google-5twyhoye","op":"saved.put","text":"ґанок","kind":"word","lang":"ru","meaning":"крыльцо"}
+{"t":[1793492759237,0],"d":"google-5twyhoye","op":"history.seen","text":"їжак","kind":"word","lang":"en","meaning":"hedgehog","c":1}
+{"t":[1793492759487,0],"d":"google-5twyhoye","op":"ai.put","text":" Haus","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"сигмы с метками\"]}"}
+{"t":[1793492825000,0],"d":"google-5twyhoye","op":"history.del","text":"größer"}
+{"t":[1793492829000,0],"d":"google-5twyhoye","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"ru","meaning":"сигмы с метками, ещё","c":1}
+{"t":[1793492833000,0],"d":"google-5twyhoye","op":"ai.put","text":"👨‍👩‍👧","lang":"English","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"family (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793492961257,0],"d":"google-5twyhoye","op":"saved.put","text":"ｶﾀｶﾅ","kind":"word","lang":"en","meaning":"half-width katakana (2)"}
+{"t":[1793492962237,0],"d":"google-5twyhoye","op":"history.seen","text":"ΣΟΦΙΑ","kind":"word","lang":"ru","meaning":"мудрость","c":1}
+{"t":[1793492963257,0],"d":"google-5twyhoye","op":"history.seen","text":"não","kind":"word","lang":"ru","meaning":"нет","c":1}
+{"t":[1793493023237,0],"d":"google-5twyhoye","op":"history.seen","text":"Com'è bello!","kind":"phrase","lang":"ru","meaning":"Как красиво!","c":1}
+{"t":[1793493032500,0],"d":"google-5twyhoye","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!, ещё","c":1}
+{"t":[1793493033507,0],"d":"google-5twyhoye","op":"history.seen","text":"🇩🇪","kind":"word","lang":"ru","meaning":"флаг Германии","c":1}
+{"t":[1793493033757,0],"d":"google-5twyhoye","op":"history.seen","text":"한국어","kind":"word","lang":"ru","meaning":"корейский язык","c":1}
+{"t":[1793493033987,0],"d":"google-5twyhoye","op":"saved.put","text":"ΑΣ̈Σ́","kind":"word","lang":"ru","meaning":"сигмы с метками"}
+{"t":[1793493034000,0],"d":"google-5twyhoye","op":"ai.put","text":"Straße","lang":"Russian","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"die Straße (pl. Straßen) — улица (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793493034000,1],"d":"google-5twyhoye","op":"saved.del","text":"Obrigado!"}
+{"t":[1793493034000,2],"d":"google-5twyhoye","op":"history.seen","text":"Zeile Trenner","kind":"phrase","lang":"ru","meaning":"разделитель строк U+2028","c":1}
+{"t":[1793493034250,0],"d":"google-5twyhoye","op":"saved.put","text":"תודה רבה","kind":"phrase","lang":"ru","meaning":"Большое спасибо"}
+{"t":[1793493034257,0],"d":"google-5twyhoye","op":"saved.put","text":" Haus","kind":"word","lang":"ru","meaning":"дом (пробел слева)"}
+{"t":[1793493094237,0],"d":"google-5twyhoye","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":1}
+{"t":[1793493098257,0],"d":"google-5twyhoye","op":"saved.put","text":"garçon","kind":"word","lang":"en","meaning":"boy"}
+{"t":[1793493278237,0],"d":"google-5twyhoye","op":"history.seen","text":"사랑해요","kind":"phrase","lang":"ru","meaning":"Я люблю тебя (2)","c":1}
+{"t":[1793493287007,0],"d":"google-5twyhoye","op":"ai.put","text":"delchar","lang":"Russian","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"класс (тон кожи) (2)\"]}"}
+{"t":[1793493290000,0],"d":"google-5twyhoye","op":"saved.put","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово (2)"}
+{"t":[1793493293987,0],"d":"google-5twyhoye","op":"history.del","text":"l’été"}
+{"t":[1793493413987,0],"d":"google-5twyhoye","op":"history.seen","text":"STRASSE","kind":"word","lang":"ru","meaning":"улица (2)","c":1}
+{"t":[1793493422250,0],"d":"google-5twyhoye","op":"saved.del","text":"« Ça va ? »"}
+{"t":[1793493422487,0],"d":"google-5twyhoye","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)","c":1}
+{"t":[1793493483737,0],"d":"google-5twyhoye","op":"saved.put","text":"你好","kind":"word","lang":"ru","meaning":"привет"}
+{"t":[1793493730000,0],"d":"google-5twyhoye","op":"history.seen","text":"𠮷野家","kind":"word","lang":"ru","meaning":"Ёсиноя","c":1}
+{"t":[1793493791257,0],"d":"google-5twyhoye","op":"history.seen","text":"Öl","kind":"word","lang":"ru","meaning":"масло","c":1}
+{"t":[1793493791257,1],"d":"google-5twyhoye","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"en","meaning":"How are you?, ещё","c":2}
+{"t":[1793493797250,0],"d":"google-5twyhoye","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)","c":2}
+{"t":[1793494116257,0],"d":"google-5twyhoye","op":"history.seen","text":"👍🏽","kind":"word","lang":"en","meaning":"thumbs up (skin tone)","c":3}
+{"t":[1793494121250,0],"d":"google-5twyhoye","op":"history.seen","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово, ещё","c":2}
+{"t":[1793494245500,0],"d":"google-5twyhoye","op":"history.seen","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок","c":1}
+{"t":[1793494247500,0],"d":"google-5twyhoye","op":"saved.put","text":"👍🏽","kind":"word","lang":"ru","meaning":"класс (тон кожи) (2)"}
+{"t":[1793494313750,0],"d":"google-5twyhoye","op":"saved.del","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ"}
+{"t":[1793494314987,0],"d":"google-5twyhoye","op":"saved.put","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (пробел справа)"}
+{"t":[1793494316250,0],"d":"google-5twyhoye","op":"ai.put","text":"ґанок","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"крыльцо\"}"}
+{"t":[1793494321257,0],"d":"google-5twyhoye","op":"ai.put","text":"coração","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"heart\",\"ещё\"]}"}
+{"t":[1793494334257,0],"d":"google-5twyhoye","op":"history.del","text":"STRASSE"}
+{"t":[1793494456500,0],"d":"google-5twyhoye","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":2}
+{"t":[1793494461487,0],"d":"google-5twyhoye","op":"saved.del","text":"ёжик"}
+{"t":[1793494586987,0],"d":"google-5twyhoye","op":"ai.put","text":"🇩🇪","lang":"English","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"flag of Germany\"\t\\ 1. Bedeutung"}
+{"t":[1793494591987,0],"d":"google-5twyhoye","op":"saved.put","text":"Häuser","kind":"word","lang":"en","meaning":"houses, ещё"}
+{"t":[1793494592007,0],"d":"google-5twyhoye","op":"saved.del","text":"Käse"}
+{"t":[1793494660237,0],"d":"google-5twyhoye","op":"history.seen","text":"più","kind":"word","lang":"ru","meaning":"больше","c":1}
+{"t":[1793494780250,0],"d":"google-5twyhoye","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"translation\":\"street and house\"}"}
+{"t":[1793494788500,0],"d":"google-5twyhoye","op":"saved.put","text":"한국어","kind":"word","lang":"ru","meaning":"корейский язык"}
+{"t":[1793494788750,0],"d":"google-5twyhoye","op":"history.seen","text":"Com'è bello!","kind":"phrase","lang":"en","meaning":"How beautiful! (2)","c":2}
+{"t":[1793494788750,1],"d":"google-5twyhoye","op":"history.seen","text":"łódź","kind":"word","lang":"en","meaning":"boat","c":1}
+{"t":[1793494790757,0],"d":"google-5twyhoye","op":"history.seen","text":"pingüino","kind":"word","lang":"ru","meaning":"пингвин","c":1}
+{"t":[1793494794750,0],"d":"google-5twyhoye","op":"saved.put","text":"GROẞ","kind":"word","lang":"en","meaning":"big"}
+{"t":[1793494795007,0],"d":"google-5twyhoye","op":"history.seen","text":"Häuser","kind":"word","lang":"ru","meaning":"дома, ещё","base":"Haus","c":1}
+{"t":[1793494918987,0],"d":"google-5twyhoye","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793494923250,0],"d":"google-5twyhoye","op":"saved.put","text":"\u0001steuer\u001f","kind":"word","lang":"ru","meaning":"управляющие символы"}
+{"t":[1793494927250,0],"d":"google-5twyhoye","op":"ai.put","text":"C:\\Pfad\\Datei","lang":"Russian","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"«Как дела?»\"]}"}
+{"t":[1793494931250,0],"d":"google-5twyhoye","op":"saved.put","text":" Haus","kind":"word","lang":"ru","meaning":"дом (пробел слева)"}
+{"t":[1793494936487,0],"d":"google-5twyhoye","op":"history.seen","text":"ılık","kind":"word","lang":"en","meaning":"lukewarm, ещё","c":1}
+{"t":[1793495066757,0],"d":"google-5twyhoye","op":"history.seen","text":"Zeile eins\nZeile zwei","kind":"phrase","lang":"ru","meaning":"строка один\nстрока два (2)","c":1}
+{"t":[1793495135750,0],"d":"google-5twyhoye","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"en","meaning":"sigmas with marks","c":2}
+{"t":[1793495145257,0],"d":"google-5twyhoye","op":"history.seen","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово","c":3}
+{"t":[1793495265250,0],"d":"google-5twyhoye","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"ru","meaning":"сегодня, ещё","c":1}
+{"t":[1793495269250,0],"d":"google-5twyhoye","op":"ai.put","text":"ёжик","lang":"German","section":"analysis","ver":3,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Igel\"\t\\ 1. Bedeutung"}
+{"t":[1793495269500,0],"d":"google-5twyhoye","op":"history.seen","text":"café","kind":"word","lang":"en","meaning":"coffee","c":1}
+{"t":[1793495329500,0],"d":"google-5twyhoye","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"English","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"street and house (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793495330737,0],"d":"google-5twyhoye","op":"ai.put","text":"ｶﾀｶﾅ","lang":"Russian","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"катакана (полуширинная)\"\t\\ 1. Bedeutung"}
+{"t":[1793495334757,0],"d":"google-5twyhoye","op":"saved.put","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет, ещё"}
+{"t":[1793495394987,0],"d":"google-5twyhoye","op":"ai.put","text":"Hauß","lang":"Russian","section":"analysis","ver":0,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"кофе\"\t\\ 1. Bedeutung"}
+{"t":[1793495460237,0],"d":"google-5twyhoye","op":"ai.put","text":"Hauß","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"coffee"}
+{"t":[1793495460237,1],"d":"google-5twyhoye","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"wisdom\"]}"}
+{"t":[1793495590750,0],"d":"google-5twyhoye","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend!","c":1}
+{"t":[1793495599750,0],"d":"google-5twyhoye","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"de","meaning":"Noch einmal, ещё","c":1}
+{"t":[1793495607987,0],"d":"google-5twyhoye","op":"ai.put","text":"Öl","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"oil (2)\"]}"}
+{"t":[1793495608257,0],"d":"google-5twyhoye","op":"saved.put","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (пробел справа) (2)"}
+{"t":[1793495612250,0],"d":"google-5twyhoye","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":1}
+{"t":[1793495617750,0],"d":"google-5twyhoye","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь! (NFD) (2)","c":1}
+{"t":[1793495681750,0],"d":"google-5twyhoye","op":"saved.put","text":"Öl","kind":"word","lang":"en","meaning":"oil"}
+{"t":[1793495746000,0],"d":"google-5twyhoye","op":"history.seen","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел)","c":1}
+{"t":[1793495750237,0],"d":"google-5twyhoye","op":"history.seen","text":"Öl","kind":"word","lang":"ru","meaning":"масло, ещё","c":2}
+{"t":[1793495751250,0],"d":"google-5twyhoye","op":"history.del","text":"łódź"}
+{"t":[1793495872507,0],"d":"google-5twyhoye","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь!","c":1}
+{"t":[1793495872507,1],"d":"google-5twyhoye","op":"history.seen","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы","c":1}
+{"t":[1793495873500,0],"d":"google-5twyhoye","op":"history.seen","text":"Ещё раз","kind":"phrase","lang":"de","meaning":"Noch einmal, ещё","c":2}
+{"t":[1793495879757,0],"d":"google-5twyhoye","op":"history.seen","text":"Mädchen","kind":"word","lang":"ru","meaning":"девочка","c":1}
+{"t":[1793495883750,0],"d":"google-5twyhoye","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"ru","meaning":"Я тебя люблю. (2)","c":1}
+{"t":[1793495884987,0],"d":"google-5twyhoye","op":"ai.put","text":"delchar","lang":"Russian","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"DEL внутри (2)"}
+{"t":[1793495945250,0],"d":"google-5twyhoye","op":"ai.put","text":"Gdańsk","lang":"Russian","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"флаг Германии\"]}"}
+{"t":[1793495945250,1],"d":"google-5twyhoye","op":"history.seen","text":"größer","kind":"word","lang":"ru","meaning":"больше","base":"groß","c":1}
+{"t":[1793495945257,0],"d":"google-5twyhoye","op":"history.seen","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS)","c":1}
+{"t":[1793496009737,0],"d":"google-5twyhoye","op":"history.seen","text":"你好","kind":"word","lang":"ru","meaning":"привет","c":2}
+{"t":[1793496010000,0],"d":"google-5twyhoye","op":"history.del","text":"Добрий вечір"}
+{"t":[1793496070000,0],"d":"google-5twyhoye","op":"saved.put","text":"größer","kind":"word","lang":"en","meaning":"bigger, ещё"}
+{"t":[1793496130000,0],"d":"google-5twyhoye","op":"ai.put","text":"Mädchen","lang":"Russian","section":"analysis","ver":3,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"девочка (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793496202000,0],"d":"google-5twyhoye","op":"history.del","text":"Ещё раз"}
+{"t":[1793496202237,0],"d":"google-5twyhoye","op":"ai.put","text":"Mädchen","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"girl"}
+{"t":[1793496202237,1],"d":"google-5twyhoye","op":"history.seen","text":"съесть","kind":"word","lang":"de","meaning":"aufessen","base":"есть","c":1}
+{"t":[1793496203257,0],"d":"google-5twyhoye","op":"ai.put","text":"Ich mache die Tür zu!","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Я закрываю дверь!\",\"ещё\"]}"}
+{"t":[1793496204000,0],"d":"google-5twyhoye","op":"history.seen","text":"Hauß","kind":"word","lang":"ru","meaning":"ß","c":1}
+{"t":[1793496204237,0],"d":"google-5twyhoye","op":"ai.put","text":"pingüino","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"penguin\"\t\\ 1. Bedeutung"}
+{"t":[1793496208237,0],"d":"google-5twyhoye","op":"saved.put","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел)"}
+{"t":[1793496208250,0],"d":"google-5twyhoye","op":"saved.put","text":"a/b </script> & <b>","kind":"phrase","lang":"ru","meaning":"<разметка> & «кавычки»"}
+{"t":[1793496268507,0],"d":"google-5twyhoye","op":"history.seen","text":"não","kind":"word","lang":"ru","meaning":"нет","c":2}
+{"t":[1793496272500,0],"d":"google-5twyhoye","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin","c":1}
+{"t":[1793496272737,0],"d":"google-5twyhoye","op":"history.seen","text":"não","kind":"word","lang":"en","meaning":"no","c":3}
+{"t":[1793496340757,0],"d":"google-5twyhoye","op":"history.seen","text":"\tHaus\n","kind":"word","lang":"ru","meaning":"дом (табуляция, перевод строки)","c":1}
+{"t":[1793496341000,0],"d":"google-5twyhoye","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"ru","meaning":"улица (2)","c":1}
+{"t":[1793496350000,0],"d":"google-5twyhoye","op":"history.seen","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello","c":1}
+{"t":[1793496350000,1],"d":"google-5twyhoye","op":"ai.put","text":"Добрий вечір","lang":"English","section":"analysis","ver":2071311475,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"Good evening, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793496411007,0],"d":"google-5twyhoye","op":"history.seen","text":"STRASSE","kind":"word","lang":"en","meaning":"street","c":1}
+{"t":[1793496479500,0],"d":"google-5twyhoye","op":"ai.put","text":"aufmachen","lang":"Russian","section":"offline-de","ver":3,"model":"bergamot","answer":"Добрый вечер"}
+{"t":[1793496484500,0],"d":"google-5twyhoye","op":"history.del","text":"カタカナ"}
+{"t":[1793496544750,0],"d":"google-5twyhoye","op":"history.seen","text":"garçon","kind":"word","lang":"en","meaning":"boy, ещё","c":1}
+{"t":[1793496545987,0],"d":"google-5twyhoye","op":"history.seen","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS) (2)","c":2}
+{"t":[1793496546250,0],"d":"google-5twyhoye","op":"saved.del","text":"السلام عليكم"}
+{"t":[1793496550250,0],"d":"google-5twyhoye","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot, ещё","c":2}
+{"t":[1793496615500,0],"d":"google-5twyhoye","op":"saved.del","text":"𠮷野家"}
+{"t":[1793496615737,0],"d":"google-5twyhoye","op":"ai.put","text":"Hauß","lang":"Russian","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"ß\"\t\\ 1. Bedeutung"}
+{"t":[1793496735750,0],"d":"google-5twyhoye","op":"history.seen","text":"𠮷野家","kind":"word","lang":"ru","meaning":"Ёсиноя","c":1}
+{"t":[1793496739750,0],"d":"google-5twyhoye","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!","c":1}
+{"t":[1793496863000,0],"d":"google-5twyhoye","op":"ai.put","text":"السلام عليكم","lang":"Russian","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"Мир вам\"\t\\ 1. Bedeutung"}
+{"t":[1793496927250,0],"d":"google-5twyhoye","op":"ai.put","text":"Käse","lang":"Russian","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"лето\"\t\\ 1. Bedeutung"}
+{"t":[1793496987250,0],"d":"google-5twyhoye","op":"ai.put","text":"não","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"no"}
+{"t":[1793497168250,0],"d":"google-5twyhoye","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!","c":2}
+{"t":[1793497169237,0],"d":"google-5twyhoye","op":"saved.put","text":"GROẞ","kind":"word","lang":"ru","meaning":"большой, ещё"}
+{"t":[1793497173250,0],"d":"google-5twyhoye","op":"history.del","text":"\tHaus\n"}
+{"t":[1793497177250,0],"d":"google-5twyhoye","op":"history.seen","text":"我爱你。","kind":"phrase","lang":"en","meaning":"I love you.","c":2}
+{"t":[1793497178237,0],"d":"google-5twyhoye","op":"saved.put","text":"« Ça va ? »","kind":"phrase","lang":"ru","meaning":"«Как дела?»"}
+{"t":[1793497179250,0],"d":"google-5twyhoye","op":"history.seen","text":"カタカナ","kind":"word","lang":"en","meaning":"katakana","c":1}
+{"t":[1793497180257,0],"d":"google-5twyhoye","op":"ai.put","text":"Obrigado!","lang":"Russian","section":"offline-de","ver":0,"model":"bergamot","answer":"Спасибо!"}
+{"t":[1793497244257,0],"d":"google-5twyhoye","op":"saved.put","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS), ещё"}
+{"t":[1793497304750,0],"d":"google-5twyhoye","op":"ai.put","text":"Ǆemal","lang":"Russian","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Джемаль, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793497305000,0],"d":"google-5twyhoye","op":"history.seen","text":"съесть","kind":"word","lang":"de","meaning":"aufessen (2)","base":"есть","c":2}
+{"t":[1793497309000,0],"d":"google-5twyhoye","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house (2)","c":1}
+{"t":[1793497323507,0],"d":"google-5twyhoye","op":"history.seen","text":"Straße","kind":"word","lang":"en","meaning":"street (2)","c":2}
+{"t":[1793497327500,0],"d":"google-5twyhoye","op":"history.seen","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы","c":2}
+{"t":[1793497388757,0],"d":"google-5twyhoye","op":"saved.del","text":"Straße"}
+{"t":[1793497389757,0],"d":"google-5twyhoye","op":"saved.put","text":"ılık","kind":"word","lang":"ru","meaning":"тёплый"}
+{"t":[1793497518000,0],"d":"google-5twyhoye","op":"ai.put","text":"東京","lang":"Russian","section":"context","ver":0,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"флаг Германии, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793497526250,0],"d":"google-5twyhoye","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"ru","meaning":"Добрый вечер, ещё","c":1}
+{"t":[1793497646250,0],"d":"google-5twyhoye","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed) (2)","c":2}
+{"t":[1793497646250,1],"d":"google-5twyhoye","op":"history.seen","text":"οδός","kind":"word","lang":"ru","meaning":"улица","c":1}
+{"t":[1793497770250,0],"d":"google-5twyhoye","op":"ai.put","text":"カタカナ","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"katakana\"]}"}
+{"t":[1793497770250,1],"d":"google-5twyhoye","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul, ещё"}
+{"t":[1793497783250,0],"d":"google-5twyhoye","op":"saved.del","text":"Добрий вечір"}
+{"t":[1793497789507,0],"d":"google-5twyhoye","op":"saved.put","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!"}
+{"t":[1793497909500,0],"d":"google-5twyhoye","op":"ai.put","text":"Haus","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"привет\"}"}
+{"t":[1793498047000,0],"d":"google-5twyhoye","op":"history.seen","text":"corazón","kind":"word","lang":"ru","meaning":"сердце","c":1}
+{"t":[1793498108007,0],"d":"google-5twyhoye","op":"history.seen","text":"カタカナ","kind":"word","lang":"ru","meaning":"катакана","c":2}
+{"t":[1793498169250,0],"d":"google-5twyhoye","op":"history.seen","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел)","c":2}
+{"t":[1793498169250,1],"d":"google-5twyhoye","op":"saved.del","text":"Käse"}
+{"t":[1793498233500,0],"d":"google-5twyhoye","op":"saved.del","text":"a/b </script> & <b>"}
+{"t":[1793498237507,0],"d":"google-5twyhoye","op":"history.seen","text":"cœur","kind":"word","lang":"en","meaning":"heart, ещё","c":1}
+{"t":[1793498297500,0],"d":"google-5twyhoye","op":"ai.put","text":"ёжик","lang":"German","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"Igel\"\t\\ 1. Bedeutung"}
+{"t":[1793498362487,0],"d":"google-5twyhoye","op":"history.seen","text":"Mädchen","kind":"word","lang":"en","meaning":"girl (2)","c":2}
+{"t":[1793498363507,0],"d":"google-5twyhoye","op":"history.seen","text":"Er sagte: \"Komm!\"","kind":"phrase","lang":"ru","meaning":"Он сказал: \"Иди!\"","c":1}
+{"t":[1793498364750,0],"d":"google-5twyhoye","op":"history.seen","text":"𠮷野家","kind":"word","lang":"ru","meaning":"Ёсиноя, ещё","c":2}
+{"t":[1793498428750,0],"d":"google-5twyhoye","op":"history.seen","text":"maçã","kind":"word","lang":"en","meaning":"apple, ещё","c":1}
+{"t":[1793498429000,0],"d":"google-5twyhoye","op":"saved.put","text":"שלום","kind":"word","lang":"en","meaning":"peace, hello (2)"}
+{"t":[1793498489000,0],"d":"google-5twyhoye","op":"ai.put","text":"كتاب","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"translation\":\"book, ещё\"}"}
+{"t":[1793498489487,0],"d":"google-5twyhoye","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел)","c":1}
+{"t":[1793498490500,0],"d":"google-5twyhoye","op":"history.del","text":"Haus "}
+{"t":[1793498491487,0],"d":"google-5twyhoye","op":"saved.del","text":"città"}
+{"t":[1793498498487,0],"d":"google-5twyhoye","op":"saved.put","text":"كتاب","kind":"word","lang":"en","meaning":"book"}
+{"t":[1793498503487,0],"d":"google-5twyhoye","op":"history.seen","text":"Käse","kind":"word","lang":"ru","meaning":"сыр (NFD) (2)","c":1}
+{"t":[1793498507750,0],"d":"google-5twyhoye","op":"ai.put","text":"Gdańsk","lang":"English","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"flag of Germany\"\t\\ 1. Bedeutung"}
+{"t":[1793498507750,1],"d":"google-5twyhoye","op":"saved.put","text":"élève","kind":"word","lang":"en","meaning":"pupil, ещё"}
+{"t":[1793498568750,0],"d":"google-5twyhoye","op":"ai.put","text":"perché","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"why\"\t\\ 1. Bedeutung"}
+{"t":[1793498569757,0],"d":"google-5twyhoye","op":"ai.put","text":"Haus ","lang":"Russian","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"дом (NEL\",\"разделитель абзацев) (2)\"]}"}
+{"t":[1793498569757,1],"d":"google-5twyhoye","op":"ai.put","text":"Mädchen","lang":"Russian","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"девочка\"\t\\ 1. Bedeutung"}
+{"t":[1793498630987,0],"d":"google-5twyhoye","op":"saved.put","text":"Σ","kind":"word","lang":"ru","meaning":"сигма, ещё"}
+{"t":[1793498632000,0],"d":"google-5twyhoye","op":"saved.put","text":"Com'è bello!","kind":"phrase","lang":"ru","meaning":"Как красиво! (2)"}
+{"t":[1793498636000,0],"d":"google-5twyhoye","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot (2)","c":3}
+{"t":[1793498637500,0],"d":"google-5twyhoye","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji","c":3}
+{"t":[1793498637750,0],"d":"google-5twyhoye","op":"ai.put","text":"café","lang":"Russian","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"кофе (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793498642237,0],"d":"google-5twyhoye","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"en","meaning":"street and house, ещё","c":2}
+{"t":[1793498706237,0],"d":"google-5twyhoye","op":"history.seen","text":"ёжик","kind":"word","lang":"de","meaning":"Igel","c":1}
+{"t":[1793498766500,0],"d":"google-5twyhoye","op":"ai.put","text":"¿Qué tal?","lang":"English","section":"context","ver":2071311475,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"peace, hello (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793498826500,0],"d":"google-5twyhoye","op":"saved.put","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь! (NFD)"}
+{"t":[1793498827757,0],"d":"google-5twyhoye","op":"history.seen","text":"한국어","kind":"word","lang":"en","meaning":"Korean","c":2}
+{"t":[1793498828000,0],"d":"google-5twyhoye","op":"saved.del","text":"C:\\Pfad\\Datei"}
+{"t":[1793498892500,0],"d":"google-5twyhoye","op":"history.seen","text":"Fuß","kind":"word","lang":"en","meaning":"foot (2)","c":4}
+{"t":[1793498892750,0],"d":"google-5twyhoye","op":"saved.del","text":"\u0001steuer\u001f"}
+{"t":[1793499021987,0],"d":"google-5twyhoye","op":"history.seen","text":"كتاب","kind":"word","lang":"en","meaning":"book","c":3}
+{"t":[1793499082007,0],"d":"google-5twyhoye","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus, ещё","c":1}
+{"t":[1793499090487,0],"d":"google-5twyhoye","op":"history.seen","text":"Zeile eins\nZeile zwei","kind":"phrase","lang":"ru","meaning":"строка один\nстрока два","c":2}
+{"t":[1793499094487,0],"d":"google-5twyhoye","op":"ai.put","text":"사랑해요","lang":"English","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"I love you\"\t\\ 1. Bedeutung"}
+{"t":[1793499103500,0],"d":"google-5twyhoye","op":"history.seen","text":"漢字","kind":"word","lang":"en","meaning":"kanji, ещё","c":1}
+{"t":[1793499107500,0],"d":"google-5twyhoye","op":"history.seen","text":"corazón","kind":"word","lang":"ru","meaning":"сердце (2)","c":2}
+{"t":[1793499107757,0],"d":"google-5twyhoye","op":"ai.put","text":"ΑΣ̈Σ́","lang":"English","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"sigmas with marks\"]}"}
+{"t":[1793499111750,0],"d":"google-5twyhoye","op":"history.seen","text":"ΟΔΟΣ","kind":"word","lang":"en","meaning":"street","c":2}
+{"t":[1793499232000,0],"d":"google-5twyhoye","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend!","c":2}
+{"t":[1793499233250,0],"d":"google-5twyhoye","op":"saved.put","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!"}
+{"t":[1793499233507,0],"d":"google-5twyhoye","op":"ai.put","text":"l’été","lang":"English","section":"context","ver":3,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"the summer (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793499234507,0],"d":"google-5twyhoye","op":"saved.put","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок"}
+{"t":[1793499239757,0],"d":"google-5twyhoye","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел) (2)","c":1}
+{"t":[1793499242000,0],"d":"google-5twyhoye","op":"history.seen","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","kind":"phrase","lang":"ru","meaning":"улица и дом","c":3}
+{"t":[1793499242000,1],"d":"google-5twyhoye","op":"history.seen","text":"a/b </script> & <b>","kind":"phrase","lang":"ru","meaning":"<разметка> & «кавычки»","c":1}
+{"t":[1793499362000,0],"d":"google-5twyhoye","op":"history.del","text":"łódź"}
+{"t":[1793499363007,0],"d":"google-5twyhoye","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus","c":2}
+{"t":[1793499372237,0],"d":"google-5twyhoye","op":"history.seen","text":"Obrigado!","kind":"phrase","lang":"en","meaning":"Thank you!","c":3}
+{"t":[1793499434237,0],"d":"google-5twyhoye","op":"history.del","text":"Ich mache die Tür zu!"}
+{"t":[1793499438257,0],"d":"google-5twyhoye","op":"saved.del","text":"كتاب"}
+{"t":[1793499438737,0],"d":"google-5twyhoye","op":"ai.put","text":"Добрый вечер!","lang":"German","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Guten Abend!, ещё\"}"}
+{"t":[1793499442757,0],"d":"google-5twyhoye","op":"history.seen","text":"Добрий вечір","kind":"phrase","lang":"ru","meaning":"Добрый вечер","c":2}
+{"t":[1793499443257,0],"d":"google-5twyhoye","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"ru","meaning":"панграмма (2)","c":2}
+{"t":[1793499448750,0],"d":"google-5twyhoye","op":"history.seen","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend!, ещё","c":1}
+{"t":[1793499450757,0],"d":"google-5twyhoye","op":"history.del","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. "}
+{"t":[1793499454987,0],"d":"google-5twyhoye","op":"saved.put","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (пробел справа) (2)"}
+{"t":[1793499515007,0],"d":"google-5twyhoye","op":"saved.put","text":"cœur","kind":"word","lang":"en","meaning":"heart (2)"}
+{"t":[1793499526237,0],"d":"google-5twyhoye","op":"ai.put","text":"Zeile Trenner","lang":"Russian","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"разделитель строк U+2028\"]}"}
+{"t":[1793499526257,0],"d":"google-5twyhoye","op":"history.seen","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","kind":"phrase","lang":"ru","meaning":"очень длинный отрывок","c":1}
+{"t":[1793499588500,0],"d":"google-5twyhoye","op":"history.seen","text":"GROẞ","kind":"word","lang":"en","meaning":"big","c":1}
+{"t":[1793499590737,0],"d":"google-5twyhoye","op":"ai.put","text":"οδός","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"улица\"}"}
+{"t":[1793499654750,0],"d":"google-5twyhoye","op":"ai.put","text":"delchar","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"DEL внутри\"]}"}
+{"t":[1793499655750,0],"d":"google-5twyhoye","op":"ai.put","text":"Gdańsk","lang":"Russian","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"флаг Германии, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793499795757,0],"d":"google-5twyhoye","op":"history.del","text":"\u0001steuer\u001f"}
+{"t":[1793499915757,0],"d":"google-5twyhoye","op":"history.seen","text":"\u000bHaus\u001c","kind":"word","lang":"ru","meaning":"дом (VT, FS)","c":3}
+{"t":[1793499924750,0],"d":"google-5twyhoye","op":"saved.put","text":"Добрый вечер!","kind":"phrase","lang":"de","meaning":"Guten Abend! (2)"}
+{"t":[1793500105750,0],"d":"google-5twyhoye","op":"saved.put","text":"　日本　","kind":"word","lang":"ru","meaning":"Япония (идеографический пробел)"}
+{"t":[1793500229750,0],"d":"google-5twyhoye","op":"ai.put","text":"Häuser","lang":"English","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"houses\"\t\\ 1. Bedeutung"}
+{"t":[1793500290757,0],"d":"google-5twyhoye","op":"history.seen","text":"niño","kind":"word","lang":"en","meaning":"child","c":2}
+{"t":[1793500291007,0],"d":"google-5twyhoye","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"en","meaning":"peace (pointed)","c":3}
+{"t":[1793500418500,0],"d":"google-5twyhoye","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":3}
+{"t":[1793500479507,0],"d":"google-5twyhoye","op":"history.seen","text":"Straße","kind":"word","lang":"ru","meaning":"die Straße (pl. Straßen) — улица (2)","c":3}
+{"t":[1793500479507,1],"d":"google-5twyhoye","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus (2)","c":3}
+{"t":[1793500479507,2],"d":"google-5twyhoye","op":"saved.put","text":"ılık","kind":"word","lang":"ru","meaning":"тёплый, ещё"}
+{"t":[1793500540507,0],"d":"google-5twyhoye","op":"saved.put","text":"Σ","kind":"word","lang":"en","meaning":"sigma"}
+{"t":[1793500609500,0],"d":"google-5twyhoye","op":"ai.put","text":"perché","lang":"Russian","section":"offline-de","ver":-1532418720,"model":"bergamot","answer":"почему (2)"}
+{"t":[1793500673507,0],"d":"google-5twyhoye","op":"ai.put","text":"你好","lang":"Russian","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"привет\"}"}
+{"t":[1793500741500,0],"d":"google-5twyhoye","op":"ai.put","text":"مرحبا","lang":"English","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"translation\":\"hello (2)\"}"}
+{"t":[1793500805507,0],"d":"google-5twyhoye","op":"ai.put","text":"GROẞ","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"big (2)\"}"}
+{"t":[1793500807757,0],"d":"google-5twyhoye","op":"history.seen","text":"C:\\Pfad\\Datei","kind":"phrase","lang":"ru","meaning":"путь \\ с обратной косой","c":1}
+{"t":[1793500808987,0],"d":"google-5twyhoye","op":"history.del","text":"漢字"}
+{"t":[1793500870007,0],"d":"google-5twyhoye","op":"history.del","text":"Wie geht's?"}
+{"t":[1793500999500,0],"d":"google-5twyhoye","op":"history.seen","text":"שָׁלוֹם","kind":"word","lang":"ru","meaning":"мир (с огласовками), ещё","c":4}
+{"t":[1793501004750,0],"d":"google-5twyhoye","op":"history.seen","text":"カタカナ","kind":"word","lang":"ru","meaning":"катакана","c":1}
+{"t":[1793501005750,0],"d":"google-5twyhoye","op":"ai.put","text":"aujourd'hui","lang":"Russian","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"сегодня"}
+{"t":[1793501069750,0],"d":"google-5twyhoye","op":"history.del","text":"ΑΣ̈Σ́"}
+{"t":[1793501075000,0],"d":"google-5twyhoye","op":"history.seen","text":"delchar","kind":"word","lang":"ru","meaning":"DEL внутри","c":1}
+{"t":[1793501135007,0],"d":"google-5twyhoye","op":"saved.put","text":"perché","kind":"word","lang":"ru","meaning":"почему"}
+{"t":[1793501199987,0],"d":"google-5twyhoye","op":"ai.put","text":"größer","lang":"Russian","section":"context","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"больше, ещё\"\t\\ 1. Bedeutung"}
+{"t":[1793501208000,0],"d":"google-5twyhoye","op":"history.seen","text":"\tHaus\n","kind":"word","lang":"ru","meaning":"дом (табуляция, перевод строки)","c":1}
+{"t":[1793501211987,0],"d":"google-5twyhoye","op":"saved.del","text":"東京"}
+{"t":[1793501218737,0],"d":"google-5twyhoye","op":"history.del","text":"Ich mache die Tür zu!"}
+{"t":[1793501278737,0],"d":"google-5twyhoye","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus","c":4}
+{"t":[1793501281250,0],"d":"google-5twyhoye","op":"ai.put","text":"aufmachen","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Good evening (2)\"]}"}
+{"t":[1793501346250,0],"d":"google-5twyhoye","op":"history.seen","text":"C:\\Pfad\\Datei","kind":"phrase","lang":"ru","meaning":"путь \\ с обратной косой","c":2}
+{"t":[1793501346250,1],"d":"google-5twyhoye","op":"ai.put","text":"« Ça va ? »","lang":"Russian","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"translation\":\"«Как дела?»\"}"}
+{"t":[1793501350500,0],"d":"google-5twyhoye","op":"history.seen","text":" Haus","kind":"word","lang":"ru","meaning":"дом (пробел слева)","c":1}
+{"t":[1793501470757,0],"d":"google-5twyhoye","op":"ai.put","text":"größer","lang":"English","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"translation\":\"bigger\"}"}
+{"t":[1793501478750,0],"d":"google-5twyhoye","op":"saved.del","text":"¡Hola, amigo!"}
+{"t":[1793501487750,0],"d":"google-5twyhoye","op":"history.seen","text":"ｶﾀｶﾅ","kind":"word","lang":"ru","meaning":"катакана (полуширинная), ещё","c":1}
+{"t":[1793501489000,0],"d":"google-5twyhoye","op":"history.seen","text":"كتاب","kind":"word","lang":"ru","meaning":"книга (2)","c":4}
+{"t":[1793501489987,0],"d":"google-5twyhoye","op":"history.del","text":"GROẞ"}
+{"t":[1793501550237,0],"d":"google-5twyhoye","op":"ai.put","text":"İstanbul","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"Istanbul (2)\"]}"}
+{"t":[1793501619250,0],"d":"google-5twyhoye","op":"history.seen","text":"Grüß Gott","kind":"phrase","lang":"en","meaning":"Hello","c":2}
+{"t":[1793501623250,0],"d":"google-5twyhoye","op":"saved.put","text":"café","kind":"word","lang":"en","meaning":"coffee, ещё"}
+{"t":[1793501627250,0],"d":"google-5twyhoye","op":"history.seen","text":"¡Hola, amigo!","kind":"phrase","lang":"en","meaning":"Hi, friend! (2)","c":3}
+{"t":[1793501694257,0],"d":"google-5twyhoye","op":"saved.put","text":"İstanbul","kind":"word","lang":"en","meaning":"Istanbul, ещё"}
+{"t":[1793501694500,0],"d":"google-5twyhoye","op":"ai.put","text":"Obrigado!","lang":"Russian","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"Спасибо!\"}"}
+{"t":[1793501695500,0],"d":"google-5twyhoye","op":"ai.put","text":"カタカナ","lang":"English","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"katakana\",\"ещё\"]}"}
+{"t":[1793501755487,0],"d":"google-5twyhoye","op":"history.del","text":"łódź"}
+{"t":[1793501756750,0],"d":"google-5twyhoye","op":"history.seen","text":"aujourd'hui","kind":"word","lang":"en","meaning":"today","c":2}
+{"t":[1793501940987,0],"d":"google-5twyhoye","op":"saved.put","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок, ещё"}
+{"t":[1793501941000,0],"d":"google-5twyhoye","op":"ai.put","text":"łódź","lang":"Russian","section":"quick","ver":0,"model":"claude-haiku-5-5","answer":"{\"translation\":\"лодка\"}"}
+{"t":[1793501941000,1],"d":"google-5twyhoye","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram (2)","c":3}
+{"t":[1793501945250,0],"d":"google-5twyhoye","op":"history.seen","text":"Übung","kind":"word","lang":"ru","meaning":"упражнение (2)","c":1}
+{"t":[1793502005237,0],"d":"google-5twyhoye","op":"saved.put","text":"café","kind":"word","lang":"en","meaning":"coffee"}
+{"t":[1793502005487,0],"d":"google-5twyhoye","op":"history.seen","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"ru","meaning":"панграмма","c":4}
+{"t":[1793502010750,0],"d":"google-5twyhoye","op":"history.del","text":"كتاب"}
+{"t":[1793502070987,0],"d":"google-5twyhoye","op":"ai.put","text":"Haus ","lang":"Russian","section":"quick","ver":0,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"дом (NEL\",\"разделитель абзацев)\"]}"}
+{"t":[1793502071487,0],"d":"google-5twyhoye","op":"saved.put","text":"οδός","kind":"word","lang":"en","meaning":"street (2)"}
+{"t":[1793502073500,0],"d":"google-5twyhoye","op":"history.del","text":"שלום"}
+{"t":[1793502077757,0],"d":"google-5twyhoye","op":"ai.put","text":"Добрый вечер!","lang":"German","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"translation\":\"Guten Abend! (2)\"}"}
+{"t":[1793502142757,0],"d":"google-5twyhoye","op":"history.seen","text":"pingüino","kind":"word","lang":"en","meaning":"penguin","c":1}
+{"t":[1793502146750,0],"d":"google-5twyhoye","op":"saved.put","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы (2)"}
+{"t":[1793502147000,0],"d":"google-5twyhoye","op":"history.seen","text":"Tab\there","kind":"phrase","lang":"ru","meaning":"табуляция\tвнутри","c":1}
+{"t":[1793502147007,0],"d":"google-5twyhoye","op":"history.seen","text":"你好","kind":"word","lang":"en","meaning":"hello","c":4}
+{"t":[1793502147007,1],"d":"google-5twyhoye","op":"saved.put","text":"não","kind":"word","lang":"en","meaning":"no (2)"}
+{"t":[1793502270237,0],"d":"google-5twyhoye","op":"history.seen","text":"città","kind":"word","lang":"en","meaning":"city","c":3}
+{"t":[1793502330250,0],"d":"google-5twyhoye","op":"history.seen","text":"Straße","kind":"word","lang":"ru","meaning":"die Straße (pl. Straßen) — улица","c":4}
+{"t":[1793502390237,0],"d":"google-5twyhoye","op":"ai.put","text":"café","lang":"Russian","section":"offline-de","ver":3,"model":"bergamot","answer":"кофе"}
+{"t":[1793502466507,0],"d":"google-5twyhoye","op":"ai.put","text":"Mädchen","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"girl"}
+{"t":[1793502467000,0],"d":"google-5twyhoye","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"ru","meaning":"дом 🏠, ещё","c":1}
+{"t":[1793502531487,0],"d":"google-5twyhoye","op":"saved.put","text":"Ich mache die Tür zu!","kind":"phrase","lang":"en","meaning":"I close the door!"}
+{"t":[1793502535500,0],"d":"google-5twyhoye","op":"ai.put","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","lang":"Russian","section":"offline-de","ver":-1532418720,"model":"bergamot","answer":"очень длинный отрывок"}
+{"t":[1793502539750,0],"d":"google-5twyhoye","op":"ai.put","text":"תודה רבה","lang":"English","section":"offline-de","ver":0,"model":"bergamot","answer":"Thank you very much"}
+{"t":[1793502600737,0],"d":"google-5twyhoye","op":"saved.put","text":"Zeile eins\nZeile zwei","kind":"phrase","lang":"ru","meaning":"строка один\nстрока два"}
+{"t":[1793502660987,0],"d":"google-5twyhoye","op":"saved.put","text":"🇩🇪","kind":"word","lang":"ru","meaning":"флаг Германии"}
+{"t":[1793502781000,0],"d":"google-5twyhoye","op":"saved.del","text":"Ha­us"}
+{"t":[1793502781250,0],"d":"google-5twyhoye","op":"history.seen","text":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","kind":"word","lang":"ru","meaning":"длинное слово, ещё","c":4}
+{"t":[1793502785507,0],"d":"google-5twyhoye","op":"history.del","text":"Ha­us"}
+{"t":[1793502847507,0],"d":"google-5twyhoye","op":"history.del","text":"їжак"}
+{"t":[1793502851487,0],"d":"google-5twyhoye","op":"history.seen","text":"più","kind":"word","lang":"en","meaning":"more","c":2}
+{"t":[1793502853500,0],"d":"google-5twyhoye","op":"history.del","text":"aujourd'hui"}
+{"t":[1793502857500,0],"d":"google-5twyhoye","op":"ai.put","text":"Haus ","lang":"Russian","section":"context","ver":0,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"дом (NEL, разделитель абзацев) (2)\"\t\\ 1. Bedeutung"}
+{"t":[1793502917507,0],"d":"google-5twyhoye","op":"history.seen","text":" Haus","kind":"word","lang":"ru","meaning":"дом (пробел слева)","c":2}
+{"t":[1793502977507,0],"d":"google-5twyhoye","op":"ai.put","text":"ΣΟΦΙΑ","lang":"English","section":"quick","ver":3,"model":"claude-haiku-5-5","answer":"{\"translation\":\"wisdom, ещё\"}"}
+{"t":[1793503041500,0],"d":"google-5twyhoye","op":"history.seen","text":"élève","kind":"word","lang":"en","meaning":"pupil (2)","base":"élever","c":1}
+{"t":[1793503107487,0],"d":"google-5twyhoye","op":"ai.put","text":"ひらがな","lang":"English","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"hiragana\",\"ещё\"]}"}
+{"t":[1793503111487,0],"d":"google-5twyhoye","op":"saved.put","text":"Zażółć gęślą jaźń","kind":"phrase","lang":"en","meaning":"a pangram, ещё"}
+{"t":[1793503171507,0],"d":"google-5twyhoye","op":"history.seen","text":"café","kind":"word","lang":"en","meaning":"coffee","c":2}
+{"t":[1793503232500,0],"d":"google-5twyhoye","op":"saved.put","text":"¿Qué tal?","kind":"phrase","lang":"ru","meaning":"Как дела?"}
+{"t":[1793503233000,0],"d":"google-5twyhoye","op":"saved.put","text":"niño","kind":"word","lang":"en","meaning":"child"}
+{"t":[1793503233257,0],"d":"google-5twyhoye","op":"ai.put","text":"Hauß","lang":"Russian","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"ß\"\t\\ 1. Bedeutung"}
+{"t":[1793503297500,0],"d":"google-5twyhoye","op":"history.seen","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","kind":"phrase","lang":"ru","meaning":"очень длинный отрывок, ещё","c":2}
+{"t":[1793503421500,0],"d":"google-5twyhoye","op":"saved.del","text":"Grüß Gott"}
+{"t":[1793503548750,0],"d":"google-5twyhoye","op":"ai.put","text":"日本語","lang":"English","section":"quick","ver":-1532418720,"model":"gpt-5.2-mini","answer":"{\"translation\":\"to open\"}"}
+{"t":[1793503613987,0],"d":"google-5twyhoye","op":"ai.put","text":"\u0001steuer\u001f","lang":"Russian","section":"quick","ver":2071311475,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"управляющие символы (2)\"]}"}
+{"t":[1793503618007,0],"d":"google-5twyhoye","op":"ai.put","text":"aujourd'hui","lang":"Russian","section":"offline-de","ver":0,"model":"bergamot","answer":"сегодня"}
+{"t":[1793503618007,1],"d":"google-5twyhoye","op":"history.seen","text":"İSTANBUL","kind":"word","lang":"en","meaning":"Istanbul (2)","c":1}

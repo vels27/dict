@@ -1,0 +1,81 @@
+{"t":[1790816995987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"aufmachen","kind":"word","lang":"ru","meaning":"открывать (2)"}
+{"t":[1790820596007,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Σ","kind":"word","lang":"ru","meaning":"сигма (2)","c":1}
+{"t":[1790852995987,0],"d":"onyx-oamzpbma","op":"saved.del","text":"aufmachen"}
+{"t":[1790860195987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"città","kind":"word","lang":"ru","meaning":"город (2)"}
+{"t":[1790896258000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Hauß","kind":"word","lang":"ru","meaning":"ß (2)","c":1}
+{"t":[1790900100987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"їжак","kind":"word","lang":"ru","meaning":"ёж"}
+{"t":[1790903761000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (неразрывный пробел)","c":1}
+{"t":[1790911080987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"¿Qué tal?","lang":"Russian","section":"analysis","ver":2071311475,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"Как дела?\"\t\\ 1. Bedeutung"}
+{"t":[1790986802000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"corazón","kind":"word","lang":"ru","meaning":"сердце","c":2}
+{"t":[1790994061987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Wie geht's?","lang":"English","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"Gdansk\"\t\\ 1. Bedeutung"}
+{"t":[1791091623000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Ещё раз","lang":"Russian","section":"analysis","ver":0,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"привет\"\t\\ 1. Bedeutung"}
+{"t":[1791127743000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"ru","meaning":"Как дела? (2)","c":1}
+{"t":[1791127803987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Hau\u00df","lang":"Russian","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"\u00df (2)\"\t\\ 1. Bedeutung"}
+{"t":[1791160264000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. Es war einmal ein kleines Haus am Rande eines großen, dunklen Waldes, und niemand wusste, wer darin wohnte. ","lang":"Russian","section":"analysis","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"очень длинный отрывок\"\t\\ 1. Bedeutung"}
+{"t":[1791160265000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"delchar","kind":"word","lang":"ru","meaning":"DEL внутри, ещё"}
+{"t":[1791196386000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"😀","kind":"word","lang":"ru","meaning":"улыбка, ещё"}
+{"t":[1791293586007,0],"d":"onyx-oamzpbma","op":"history.seen","text":"não","kind":"word","lang":"ru","meaning":"нет","c":1}
+{"t":[1791325986000,0],"d":"onyx-oamzpbma","op":"saved.del","text":"\u000bHaus\u001c"}
+{"t":[1791358386987,0],"d":"onyx-oamzpbma","op":"history.del","text":"garçon"}
+{"t":[1791423187000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Häuser","lang":"Russian","section":"quick","ver":3,"model":"gpt-5.2-mini","answer":"{\"base\":\"Haus\",\"article\":\"das\",\"meanings\":[\"дома\"]}"}
+{"t":[1791531249000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"pingüino","lang":"Russian","section":"analysis","ver":-1532418720,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"пингвин\"\t\\ 1. Bedeutung"}
+{"t":[1791534849000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Gdańsk","kind":"word","lang":"ru","meaning":"Гданьск","c":1}
+{"t":[1791567311000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"🇩🇪","kind":"word","lang":"ru","meaning":"флаг Германии, ещё"}
+{"t":[1791639490987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Добрий вечір","kind":"phrase","lang":"en","meaning":"Good evening, ещё","v":2,"x":{"y":[1,null,true]}}
+{"t":[1791639492000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"مرحبا","kind":"word","lang":"ru","meaning":"привет","c":1}
+{"t":[1791639553000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"perché","kind":"word","lang":"ru","meaning":"почему","c":1}
+{"t":[1791718815000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"STRASSE","kind":"word","lang":"ru","meaning":"улица"}
+{"t":[1791758476007,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Haus 🏠","kind":"phrase","lang":"ru","meaning":"дом 🏠 (2)","c":1}
+{"t":[1791758537000,0],"d":"onyx-oamzpbma","op":"saved.del","text":"ёжик"}
+{"t":[1791798138000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Käse","kind":"word","lang":"ru","meaning":"der Käse — сыр, ещё"}
+{"t":[1791798200000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"日本語","kind":"word","lang":"ru","meaning":"японский язык (2)","c":1}
+{"t":[1791830779987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"¿Qué tal?","kind":"phrase","lang":"ru","meaning":"Как дела?","c":1}
+{"t":[1791902841987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"日本語","kind":"word","lang":"ru","meaning":"японский язык","c":2}
+{"t":[1791935365000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"źdźbło","kind":"word","lang":"ru","meaning":"стебель","c":1}
+{"t":[1792000467007,0],"d":"onyx-oamzpbma","op":"history.seen","text":"aufmachen","kind":"word","lang":"ru","meaning":"открывать (2)","base":"machen","c":2}
+{"t":[1792000527987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"ΟΔΟΣ","kind":"word","lang":"ru","meaning":"улица"}
+{"t":[1792000588000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"السلام عليكم","kind":"phrase","lang":"ru","meaning":"Мир вам"}
+{"t":[1792000648000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"ΑΣ̈Σ́","lang":"English","section":"offline-de","ver":2071311475,"model":"bergamot","answer":"sigmas with marks (2)"}
+{"t":[1792170030987,0],"d":"onyx-oamzpbma","op":"saved.del","text":"🇩🇪"}
+{"t":[1792173630987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Tab\there","kind":"phrase","lang":"ru","meaning":"табуляция\tвнутри, ещё","c":2}
+{"t":[1792213533000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"STRASSE","kind":"word","lang":"ru","meaning":"улица","c":1}
+{"t":[1792217132987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Zażółć gęślą jaźń","lang":"Russian","section":"context","ver":2071311475,"model":"gpt-5.2-mini","answer":"**context**\n\n- \"панграмма\"\t\\ 1. Bedeutung"}
+{"t":[1792224395000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"GROẞ","kind":"word","lang":"ru","meaning":"большой (2)"}
+{"t":[1792256796007,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Добрий вечір","kind":"phrase","lang":"ru","meaning":"Добрый вечер"}
+{"t":[1792335997000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"maçã","kind":"word","lang":"ru","meaning":"яблоко","c":2}
+{"t":[1792336057007,0],"d":"onyx-oamzpbma","op":"history.seen","text":"漢字","kind":"word","lang":"ru","meaning":"иероглифы, ещё","c":3}
+{"t":[1792368457000,0],"d":"onyx-oamzpbma","op":"history.del","text":"perché"}
+{"t":[1792368519000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Ǆemal","kind":"word","lang":"ru","meaning":"Джемаль","c":3,"book":"Effi Briest","tags":["nature","ö"]}
+{"t":[1792368579000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"كتاب","kind":"word","lang":"ru","meaning":"книга","c":1}
+{"t":[1792368638987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"Zeile Trenner","lang":"Russian","section":"analysis","ver":0,"model":"gpt-5.2-mini","answer":"**analysis**\n\n- \"управляющие символы\"\t\\ 1. Bedeutung"}
+{"t":[1792368700000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"aufmachen","kind":"word","lang":"ru","meaning":"открывать","base":"machen","c":3}
+{"t":[1792372304000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"дом","kind":"word","lang":"de","meaning":"Haus","c":2}
+{"t":[1792480484987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"漢字","lang":"Russian","section":"offline-de","ver":3,"model":"bergamot","answer":"иероглифы"}
+{"t":[1792512884987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь!","c":1}
+{"t":[1792552548000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"ΟΔΟΣ","lang":"Russian","section":"context","ver":-1532418720,"model":"claude-haiku-5-5","answer":"**context**\n\n- \"улица\"\t\\ 1. Bedeutung"}
+{"t":[1792754148000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"GROẞ","kind":"word","lang":"ru","meaning":"большой"}
+{"t":[1792822609000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"źdźbło","kind":"word","lang":"ru","meaning":"стебель"}
+{"t":[1792927251000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"ΑΣ̈Σ́","kind":"word","lang":"ru","meaning":"сигмы с метками (2)","c":1}
+{"t":[1792931034000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Wie geht's?","kind":"phrase","lang":"ru","meaning":"Как дела?","c":2}
+{"t":[1792934696000,0],"d":"onyx-oamzpbma","op":"saved.del","text":"​Haus"}
+{"t":[1792967156000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок"}
+{"t":[1793003276000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Haus ","kind":"word","lang":"ru","meaning":"дом (NEL, разделитель абзацев), ещё"}
+{"t":[1793006996987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Σ","kind":"word","lang":"ru","meaning":"сигма, ещё"}
+{"t":[1793050437000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Zeile Trenner","kind":"phrase","lang":"ru","meaning":"разделитель строк U+2028","c":1}
+{"t":[1793086557987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"não","lang":"Russian","section":"analysis","ver":0,"model":"claude-haiku-5-5","answer":"**analysis**\n\n- \"нет, ещё\"\t\\ 1. Bedeutung"}
+{"op": "saved.put", "d": "onyx-oamzpbma", "text": "l’été", "kind": "word", "lang": "ru", "meaning": "лето (2)", "t": [1793090157987, 0]}
+{"t":[1793097418987,0],"d":"onyx-oamzpbma","op":"ai.put","text":"ёжик","lang":"Russian","section":"quick","ver":2071311475,"model":"claude-haiku-5-5","answer":"{\"translation\":\"Ёсиноя (2)\"}"}
+{"t":[1793194619987,0],"d":"onyx-oamzpbma","op":"saved.put","text":"l’été","kind":"word","lang":"ru","meaning":"лето"}
+{"t":[1793198219987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"maçã","kind":"word","lang":"ru","meaning":"яблоко (2)","c":3}
+{"t":[1793230619987,0],"d":"onyx-oamzpbma","op":"saved.del","text":"l’été"}
+{"t":[1793234220000,0],"d":"onyx-oamzpbma","op":"ai.put","text":"ΟΔΟΣ ΚΑΙ ΣΠΙΤΙ","lang":"Russian","section":"offline-de","ver":-1532418720,"model":"bergamot","answer":"улица"}
+{"t":[1793241483000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"שלום","kind":"word","lang":"ru","meaning":"мир, привет, ещё"}
+{"t":[1793342343007,0],"d":"onyx-oamzpbma","op":"history.del","text":"Öl"}
+{"t":[1793378465000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"niño","kind":"word","lang":"ru","meaning":"ребёнок","c":1}
+{"t":[1793382065000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"Ich mache die Tür zu!","kind":"phrase","lang":"ru","meaning":"Я закрываю дверь! (NFD) (2)"}
+{"t":[1793385666987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"corazón","kind":"word","lang":"ru","meaning":"сердце","c":3}
+{"t":[1793421728000,0],"d":"onyx-oamzpbma","op":"saved.put","text":"café","kind":"word","lang":"ru","meaning":"кофе"}
+{"t":[1793425388007,0],"d":"onyx-oamzpbma","op":"ai.put","text":"\u0001steuer\u001f","lang":"Russian","section":"quick","ver":-1532418720,"model":"claude-haiku-5-5","answer":"{\"translation\":\"управляющие символы (2)\"}"}
+{"t":[1793429169000,0],"d":"onyx-oamzpbma","op":"history.seen","text":"nul\u0000inside","kind":"word","lang":"ru","meaning":"NUL внутри, ещё","c":2}
+{"t":[1793432830000,0],"d":"onyx-oamzpbma","op":"history.del","text":"Fuß"}
+{"t":[1793440151987,0],"d":"onyx-oamzpbma","op":"history.seen","text":"Öl","kind":"word","lang":"ru","meaning":"масло","c":1}
